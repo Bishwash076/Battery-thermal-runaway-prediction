@@ -1,0 +1,7 @@
+"target","horizon","selected_model","nominal_level","calibration_n","calibration_radius","test_n","test_coverage","mean_interval_width","interval_method"
+"temp",5,"Trend residual XGBoost__untuned",0.9,1167,0.0407331116832927,665,0.043609022556391,0.081466223366568,"validation residual empirical band; not a formal conformal guarantee; test coverage is audit only"
+"temp",15,"LightGBM__untuned",0.9,1654,0.146157502041755,1476,0.140243902439024,0.292315004083527,"validation residual empirical band; not a formal conformal guarantee; test coverage is audit only"
+"temp",30,"Trend residual XGBoost__untuned",0.9,1761,0.234794397210188,1809,0.158098396904367,0.46958879442037,"validation residual empirical band; not a formal conformal guarantee; test coverage is audit only"
+"pressure",5,"LightGBM__tuned",0.9,1167,0.0292316054422379,665,0.67218045112782,0.0584632108844758,"validation residual empirical band; not a formal conformal guarantee; test coverage is audit only"
+"pressure",15,"XGBoost__untuned",0.9,1654,0.0322053885515778,1476,0.392953929539295,0.0644107771031557,"validation residual empirical band; not a formal conformal guarantee; test coverage is audit only"
+"pressure",30,"LightGBM__tuned",0.9,1761,0.0298408318673067,1809,0.194582642343836,0.0596816637346134,"validation residual empirical band; not a formal conformal guarantee; test coverage is audit only"

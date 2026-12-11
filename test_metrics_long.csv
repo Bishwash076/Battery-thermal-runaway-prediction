@@ -1,0 +1,913 @@
+"target","horizon","model","training","metric","value","n"
+"temp",5,"Random Forest","untuned","MAE",1.11008413471178,665
+"temp",5,"Random Forest","untuned","RMSE",1.50197697169957,665
+"temp",5,"Random Forest","untuned","MSE",2.25593482351581,665
+"temp",5,"Random Forest","untuned","MAPE",0.856928500566388,665
+"temp",5,"Random Forest","untuned","sMAPE",0.851616287765089,665
+"temp",5,"Random Forest","untuned","R2",0.999723902770108,665
+"temp",5,"Random Forest","untuned","Bias",0.997605655764416,665
+"temp",5,"Random Forest","untuned","MaxAE",4.25222970833335,665
+"temp",5,"Random Forest","tuned","MAE",1.10777371087711,665
+"temp",5,"Random Forest","tuned","RMSE",1.48944505757936,665
+"temp",5,"Random Forest","tuned","MSE",2.21844657954758,665
+"temp",5,"Random Forest","tuned","MAPE",0.846737242845719,665
+"temp",5,"Random Forest","tuned","sMAPE",0.841594606870859,665
+"temp",5,"Random Forest","tuned","R2",0.99972849084606,665
+"temp",5,"Random Forest","tuned","Bias",0.998114728260431,665
+"temp",5,"Random Forest","tuned","MaxAE",4.19267952067679,665
+"temp",5,"Random Forest","calibrated","MAE",1.10777371087711,665
+"temp",5,"Random Forest","calibrated","RMSE",1.48944505757936,665
+"temp",5,"Random Forest","calibrated","MSE",2.21844657954758,665
+"temp",5,"Random Forest","calibrated","MAPE",0.846737242845719,665
+"temp",5,"Random Forest","calibrated","sMAPE",0.841594606870859,665
+"temp",5,"Random Forest","calibrated","R2",0.99972849084606,665
+"temp",5,"Random Forest","calibrated","Bias",0.998114728260431,665
+"temp",5,"Random Forest","calibrated","MaxAE",4.19267952067679,665
+"temp",5,"XGBoost","untuned","MAE",1.08723308747609,665
+"temp",5,"XGBoost","untuned","RMSE",1.44216393154658,665
+"temp",5,"XGBoost","untuned","MSE",2.07983680545389,665
+"temp",5,"XGBoost","untuned","MAPE",0.859022978005586,665
+"temp",5,"XGBoost","untuned","sMAPE",0.853686878475979,665
+"temp",5,"XGBoost","untuned","R2",0.999745454888755,665
+"temp",5,"XGBoost","untuned","Bias",0.963648484313459,665
+"temp",5,"XGBoost","untuned","MaxAE",4.01903545343879,665
+"temp",5,"XGBoost","tuned","MAE",1.09500188194881,665
+"temp",5,"XGBoost","tuned","RMSE",1.46535233675731,665
+"temp",5,"XGBoost","tuned","MSE",2.1472574708401,665
+"temp",5,"XGBoost","tuned","MAPE",0.831482098784006,665
+"temp",5,"XGBoost","tuned","sMAPE",0.826573935737128,665
+"temp",5,"XGBoost","tuned","R2",0.999737203471756,665
+"temp",5,"XGBoost","tuned","Bias",0.976483710219625,665
+"temp",5,"XGBoost","tuned","MaxAE",4.07790141785148,665
+"temp",5,"XGBoost","calibrated","MAE",1.09500188194881,665
+"temp",5,"XGBoost","calibrated","RMSE",1.46535233675731,665
+"temp",5,"XGBoost","calibrated","MSE",2.1472574708401,665
+"temp",5,"XGBoost","calibrated","MAPE",0.831482098784006,665
+"temp",5,"XGBoost","calibrated","sMAPE",0.826573935737128,665
+"temp",5,"XGBoost","calibrated","R2",0.999737203471756,665
+"temp",5,"XGBoost","calibrated","Bias",0.976483710219625,665
+"temp",5,"XGBoost","calibrated","MaxAE",4.07790141785148,665
+"temp",5,"LightGBM","untuned","MAE",1.08983841695305,665
+"temp",5,"LightGBM","untuned","RMSE",1.46676644111898,665
+"temp",5,"LightGBM","untuned","MSE",2.15140379279285,665
+"temp",5,"LightGBM","untuned","MAPE",0.840678199036327,665
+"temp",5,"LightGBM","untuned","sMAPE",0.835551921671812,665
+"temp",5,"LightGBM","untuned","R2",0.999736696015604,665
+"temp",5,"LightGBM","untuned","Bias",0.980064161529731,665
+"temp",5,"LightGBM","untuned","MaxAE",4.11175040965941,665
+"temp",5,"LightGBM","tuned","MAE",1.1354486221524,665
+"temp",5,"LightGBM","tuned","RMSE",1.50948283533487,665
+"temp",5,"LightGBM","tuned","MSE",2.2785384301706,665
+"temp",5,"LightGBM","tuned","MAPE",0.892414466439725,665
+"temp",5,"LightGBM","tuned","sMAPE",0.886612188309831,665
+"temp",5,"LightGBM","tuned","R2",0.999721136381151,665
+"temp",5,"LightGBM","tuned","Bias",1.02704955365345,665
+"temp",5,"LightGBM","tuned","MaxAE",4.14836526243658,665
+"temp",5,"LightGBM","calibrated","MAE",1.1354486221524,665
+"temp",5,"LightGBM","calibrated","RMSE",1.50948283533487,665
+"temp",5,"LightGBM","calibrated","MSE",2.2785384301706,665
+"temp",5,"LightGBM","calibrated","MAPE",0.892414466439725,665
+"temp",5,"LightGBM","calibrated","sMAPE",0.886612188309831,665
+"temp",5,"LightGBM","calibrated","R2",0.999721136381151,665
+"temp",5,"LightGBM","calibrated","Bias",1.02704955365345,665
+"temp",5,"LightGBM","calibrated","MaxAE",4.14836526243658,665
+"temp",5,"LSTM","untuned","MAE",1.17186048703377,665
+"temp",5,"LSTM","untuned","RMSE",1.5397586700964,665
+"temp",5,"LSTM","untuned","MSE",2.37085676213705,665
+"temp",5,"LSTM","untuned","MAPE",0.867250593900742,665
+"temp",5,"LSTM","untuned","sMAPE",0.862086957060936,665
+"temp",5,"LSTM","untuned","R2",0.999709837811946,665
+"temp",5,"LSTM","untuned","Bias",0.912333712701824,665
+"temp",5,"LSTM","untuned","MaxAE",4.25128386402133,665
+"temp",5,"LSTM","tuned","MAE",0.951456594501581,665
+"temp",5,"LSTM","tuned","RMSE",1.43149711097144,665
+"temp",5,"LSTM","tuned","MSE",2.04918397871958,665
+"temp",5,"LSTM","tuned","MAPE",0.624613537993365,665
+"temp",5,"LSTM","tuned","sMAPE",0.621605451051224,665
+"temp",5,"LSTM","tuned","R2",0.99974920639809,665
+"temp",5,"LSTM","tuned","Bias",0.770028109352932,665
+"temp",5,"LSTM","tuned","MaxAE",4.4589630246162,665
+"temp",5,"LSTM","calibrated","MAE",0.951456594501581,665
+"temp",5,"LSTM","calibrated","RMSE",1.43149711097144,665
+"temp",5,"LSTM","calibrated","MSE",2.04918397871958,665
+"temp",5,"LSTM","calibrated","MAPE",0.624613537993365,665
+"temp",5,"LSTM","calibrated","sMAPE",0.621605451051224,665
+"temp",5,"LSTM","calibrated","R2",0.99974920639809,665
+"temp",5,"LSTM","calibrated","Bias",0.770028109352932,665
+"temp",5,"LSTM","calibrated","MaxAE",4.4589630246162,665
+"temp",5,"Trend residual XGBoost","untuned","MAE",0.451167797679941,665
+"temp",5,"Trend residual XGBoost","untuned","RMSE",0.605492069829148,665
+"temp",5,"Trend residual XGBoost","untuned","MSE",0.366620646625985,665
+"temp",5,"Trend residual XGBoost","untuned","MAPE",0.292738548952493,665
+"temp",5,"Trend residual XGBoost","untuned","sMAPE",0.292095646217575,665
+"temp",5,"Trend residual XGBoost","untuned","R2",0.999955130377039,665
+"temp",5,"Trend residual XGBoost","untuned","Bias",0.325001412048955,665
+"temp",5,"Trend residual XGBoost","untuned","MaxAE",2.1803128007225,665
+"temp",5,"Trend residual XGBoost","tuned","MAE",0.222187550866133,665
+"temp",5,"Trend residual XGBoost","tuned","RMSE",0.288929614905425,665
+"temp",5,"Trend residual XGBoost","tuned","MSE",0.083480322369397,665
+"temp",5,"Trend residual XGBoost","tuned","MAPE",0.148700731386754,665
+"temp",5,"Trend residual XGBoost","tuned","sMAPE",0.148587282707854,665
+"temp",5,"Trend residual XGBoost","tuned","R2",0.999989783088804,665
+"temp",5,"Trend residual XGBoost","tuned","Bias",0.104144175813033,665
+"temp",5,"Trend residual XGBoost","tuned","MaxAE",1.29035877020874,665
+"temp",5,"Trend residual XGBoost","calibrated","MAE",0.146018987457707,665
+"temp",5,"Trend residual XGBoost","calibrated","RMSE",0.256663370457849,665
+"temp",5,"Trend residual XGBoost","calibrated","MSE",0.0658760857347832,665
+"temp",5,"Trend residual XGBoost","calibrated","MAPE",0.0620430293378101,665
+"temp",5,"Trend residual XGBoost","calibrated","sMAPE",0.0620419516145888,665
+"temp",5,"Trend residual XGBoost","calibrated","R2",0.999991937619563,665
+"temp",5,"Trend residual XGBoost","calibrated","Bias",-0.00359462687753009,665
+"temp",5,"Trend residual XGBoost","calibrated","MaxAE",1.14368026019503,665
+"temp",5,"Ensemble","tuned","MAE",1.11243054738803,665
+"temp",5,"Ensemble","tuned","RMSE",1.48763705068561,665
+"temp",5,"Ensemble","tuned","MSE",2.21306399457258,665
+"temp",5,"Ensemble","tuned","MAPE",0.856763725711926,665
+"temp",5,"Ensemble","tuned","sMAPE",0.851495651769556,665
+"temp",5,"Ensemble","tuned","R2",0.999729149604808,665
+"temp",5,"Ensemble","tuned","Bias",1.00054933071117,665
+"temp",5,"Ensemble","tuned","MaxAE",4.13964873365495,665
+"temp",5,"Ensemble","untuned","MAE",1.09486673549243,665
+"temp",5,"Ensemble","untuned","RMSE",1.46946186430621,665
+"temp",5,"Ensemble","untuned","MSE",2.15931817065028,665
+"temp",5,"Ensemble","untuned","MAPE",0.851903787974795,665
+"temp",5,"Ensemble","untuned","sMAPE",0.846656849255166,665
+"temp",5,"Ensemble","untuned","R2",0.999735727398168,665
+"temp",5,"Ensemble","untuned","Bias",0.980439433869199,665
+"temp",5,"Ensemble","untuned","MaxAE",4.12673562120034,665
+"temp",5,"Persistence","baseline","MAE",1.06645263157895,665
+"temp",5,"Persistence","baseline","RMSE",1.39016773532219,665
+"temp",5,"Persistence","baseline","MSE",1.93256633233082,665
+"temp",5,"Persistence","baseline","MAPE",0.728960113712164,665
+"temp",5,"Persistence","baseline","sMAPE",0.725518349599015,665
+"temp",5,"Persistence","baseline","R2",0.999763478888939,665
+"temp",5,"Persistence","baseline","Bias",0.70967067669173,665
+"temp",5,"Persistence","baseline","MaxAE",3.92900000000003,665
+"temp",5,"Causal trend","baseline","MAE",0.146018987457707,665
+"temp",5,"Causal trend","baseline","RMSE",0.256663370457849,665
+"temp",5,"Causal trend","baseline","MSE",0.0658760857347832,665
+"temp",5,"Causal trend","baseline","MAPE",0.0620430293378101,665
+"temp",5,"Causal trend","baseline","sMAPE",0.0620419516145888,665
+"temp",5,"Causal trend","baseline","R2",0.999991937619563,665
+"temp",5,"Causal trend","baseline","Bias",-0.00359462687753009,665
+"temp",5,"Causal trend","baseline","MaxAE",1.14368026019503,665
+"temp",15,"Random Forest","untuned","MAE",3.37287801916779,1476
+"temp",15,"Random Forest","untuned","RMSE",4.73640584826762,1476
+"temp",15,"Random Forest","untuned","MSE",22.4335403595037,1476
+"temp",15,"Random Forest","untuned","MAPE",2.58063068432031,1476
+"temp",15,"Random Forest","untuned","sMAPE",2.52003430677101,1476
+"temp",15,"Random Forest","untuned","R2",0.997100342726547,1476
+"temp",15,"Random Forest","untuned","Bias",2.9541902532464,1476
+"temp",15,"Random Forest","untuned","MaxAE",12.5832025416667,1476
+"temp",15,"Random Forest","tuned","MAE",3.37287801916779,1476
+"temp",15,"Random Forest","tuned","RMSE",4.73640584826762,1476
+"temp",15,"Random Forest","tuned","MSE",22.4335403595037,1476
+"temp",15,"Random Forest","tuned","MAPE",2.58063068432031,1476
+"temp",15,"Random Forest","tuned","sMAPE",2.52003430677101,1476
+"temp",15,"Random Forest","tuned","R2",0.997100342726547,1476
+"temp",15,"Random Forest","tuned","Bias",2.9541902532464,1476
+"temp",15,"Random Forest","tuned","MaxAE",12.5832025416667,1476
+"temp",15,"Random Forest","calibrated","MAE",3.37287801916779,1476
+"temp",15,"Random Forest","calibrated","RMSE",4.73640584826762,1476
+"temp",15,"Random Forest","calibrated","MSE",22.4335403595037,1476
+"temp",15,"Random Forest","calibrated","MAPE",2.58063068432031,1476
+"temp",15,"Random Forest","calibrated","sMAPE",2.52003430677101,1476
+"temp",15,"Random Forest","calibrated","R2",0.997100342726547,1476
+"temp",15,"Random Forest","calibrated","Bias",2.9541902532464,1476
+"temp",15,"Random Forest","calibrated","MaxAE",12.5832025416667,1476
+"temp",15,"XGBoost","untuned","MAE",3.17812219779859,1476
+"temp",15,"XGBoost","untuned","RMSE",4.56380279317987,1476
+"temp",15,"XGBoost","untuned","MSE",20.8282959350364,1476
+"temp",15,"XGBoost","untuned","MAPE",2.30472968192973,1476
+"temp",15,"XGBoost","untuned","sMAPE",2.25918351998906,1476
+"temp",15,"XGBoost","untuned","R2",0.99730782931121,1476
+"temp",15,"XGBoost","untuned","Bias",2.84031177918763,1476
+"temp",15,"XGBoost","untuned","MaxAE",12.3307237968445,1476
+"temp",15,"XGBoost","tuned","MAE",3.19853408523773,1476
+"temp",15,"XGBoost","tuned","RMSE",4.5814353601372,1476
+"temp",15,"XGBoost","tuned","MSE",20.9895499591154,1476
+"temp",15,"XGBoost","tuned","MAPE",2.28315755354918,1476
+"temp",15,"XGBoost","tuned","sMAPE",2.23974951752065,1476
+"temp",15,"XGBoost","tuned","R2",0.997286986350344,1476
+"temp",15,"XGBoost","tuned","Bias",2.87772465960523,1476
+"temp",15,"XGBoost","tuned","MaxAE",12.264886950016,1476
+"temp",15,"XGBoost","calibrated","MAE",3.19853408523773,1476
+"temp",15,"XGBoost","calibrated","RMSE",4.5814353601372,1476
+"temp",15,"XGBoost","calibrated","MSE",20.9895499591154,1476
+"temp",15,"XGBoost","calibrated","MAPE",2.28315755354918,1476
+"temp",15,"XGBoost","calibrated","sMAPE",2.23974951752065,1476
+"temp",15,"XGBoost","calibrated","R2",0.997286986350344,1476
+"temp",15,"XGBoost","calibrated","Bias",2.87772465960523,1476
+"temp",15,"XGBoost","calibrated","MaxAE",12.264886950016,1476
+"temp",15,"LightGBM","untuned","MAE",3.35152711660562,1476
+"temp",15,"LightGBM","untuned","RMSE",4.73119183713024,1476
+"temp",15,"LightGBM","untuned","MSE",22.3841761997278,1476
+"temp",15,"LightGBM","untuned","MAPE",2.52670748120032,1476
+"temp",15,"LightGBM","untuned","sMAPE",2.47088215839924,1476
+"temp",15,"LightGBM","untuned","R2",0.997106723313055,1476
+"temp",15,"LightGBM","untuned","Bias",3.00234410534636,1476
+"temp",15,"LightGBM","untuned","MaxAE",12.4800004724814,1476
+"temp",15,"LightGBM","tuned","MAE",3.22551487550114,1476
+"temp",15,"LightGBM","tuned","RMSE",4.61004810708037,1476
+"temp",15,"LightGBM","tuned","MSE",21.2525435495953,1476
+"temp",15,"LightGBM","tuned","MAPE",2.32600527272382,1476
+"temp",15,"LightGBM","tuned","sMAPE",2.28058631549919,1476
+"temp",15,"LightGBM","tuned","R2",0.997252992996407,1476
+"temp",15,"LightGBM","tuned","Bias",2.89209525054521,1476
+"temp",15,"LightGBM","tuned","MaxAE",12.3109333637801,1476
+"temp",15,"LightGBM","calibrated","MAE",3.22551487550114,1476
+"temp",15,"LightGBM","calibrated","RMSE",4.61004810708037,1476
+"temp",15,"LightGBM","calibrated","MSE",21.2525435495953,1476
+"temp",15,"LightGBM","calibrated","MAPE",2.32600527272382,1476
+"temp",15,"LightGBM","calibrated","sMAPE",2.28058631549919,1476
+"temp",15,"LightGBM","calibrated","R2",0.997252992996407,1476
+"temp",15,"LightGBM","calibrated","Bias",2.89209525054521,1476
+"temp",15,"LightGBM","calibrated","MaxAE",12.3109333637801,1476
+"temp",15,"LSTM","untuned","MAE",3.24289195432169,1476
+"temp",15,"LSTM","untuned","RMSE",4.56112355811757,1476
+"temp",15,"LSTM","untuned","MSE",20.8038481124151,1476
+"temp",15,"LSTM","untuned","MAPE",2.11718922614196,1476
+"temp",15,"LSTM","untuned","sMAPE",2.08229591099652,1476
+"temp",15,"LSTM","untuned","R2",0.997310989325436,1476
+"temp",15,"LSTM","untuned","Bias",2.43036695035574,1476
+"temp",15,"LSTM","untuned","MaxAE",12.3480468139649,1476
+"temp",15,"LSTM","tuned","MAE",2.89611402057346,1476
+"temp",15,"LSTM","tuned","RMSE",4.28509647826757,1476
+"temp",15,"LSTM","tuned","MSE",18.3620518280611,1476
+"temp",15,"LSTM","tuned","MAPE",1.77863552948663,1476
+"temp",15,"LSTM","tuned","sMAPE",1.7528073829367,1476
+"temp",15,"LSTM","tuned","R2",0.997626604794183,1476
+"temp",15,"LSTM","tuned","Bias",2.16790618217835,1476
+"temp",15,"LSTM","tuned","MaxAE",12.3764744019508,1476
+"temp",15,"LSTM","calibrated","MAE",2.99033212789621,1476
+"temp",15,"LSTM","calibrated","RMSE",4.28752875493761,1476
+"temp",15,"LSTM","calibrated","MSE",18.3829028244168,1476
+"temp",15,"LSTM","calibrated","MAPE",1.84076375485056,1476
+"temp",15,"LSTM","calibrated","sMAPE",1.81431761452935,1476
+"temp",15,"LSTM","calibrated","R2",0.997623909689341,1476
+"temp",15,"LSTM","calibrated","Bias",2.10957123554976,1476
+"temp",15,"LSTM","calibrated","MaxAE",12.2098558014631,1476
+"temp",15,"Trend residual XGBoost","untuned","MAE",1.29884126160352,1476
+"temp",15,"Trend residual XGBoost","untuned","RMSE",2.03010263126318,1476
+"temp",15,"Trend residual XGBoost","untuned","MSE",4.1213166934617,1476
+"temp",15,"Trend residual XGBoost","untuned","MAPE",0.713998576653749,1476
+"temp",15,"Trend residual XGBoost","untuned","sMAPE",0.708454373482288,1476
+"temp",15,"Trend residual XGBoost","untuned","R2",0.99946729737104,1476
+"temp",15,"Trend residual XGBoost","untuned","Bias",0.983222573656223,1476
+"temp",15,"Trend residual XGBoost","untuned","MaxAE",9.78965306185836,1476
+"temp",15,"Trend residual XGBoost","tuned","MAE",0.980863384213535,1476
+"temp",15,"Trend residual XGBoost","tuned","RMSE",1.31116973603825,1476
+"temp",15,"Trend residual XGBoost","tuned","MSE",1.71916607670261,1476
+"temp",15,"Trend residual XGBoost","tuned","MAPE",0.62863916805055,1476
+"temp",15,"Trend residual XGBoost","tuned","sMAPE",0.625863751439317,1476
+"temp",15,"Trend residual XGBoost","tuned","R2",0.999777788421324,1476
+"temp",15,"Trend residual XGBoost","tuned","Bias",0.68717385524224,1476
+"temp",15,"Trend residual XGBoost","tuned","MaxAE",7.8587888469612,1476
+"temp",15,"Trend residual XGBoost","calibrated","MAE",0.483050316073729,1476
+"temp",15,"Trend residual XGBoost","calibrated","RMSE",0.901623201515391,1476
+"temp",15,"Trend residual XGBoost","calibrated","MSE",0.812924397510864,1476
+"temp",15,"Trend residual XGBoost","calibrated","MAPE",0.223570393666662,1476
+"temp",15,"Trend residual XGBoost","calibrated","sMAPE",0.223196519925939,1476
+"temp",15,"Trend residual XGBoost","calibrated","R2",0.999894925094112,1476
+"temp",15,"Trend residual XGBoost","calibrated","Bias",0.187952972959198,1476
+"temp",15,"Trend residual XGBoost","calibrated","MaxAE",6.55363640092963,1476
+"temp",15,"Ensemble","tuned","MAE",3.25804596638483,1476
+"temp",15,"Ensemble","tuned","RMSE",4.63559707389465,1476
+"temp",15,"Ensemble","tuned","MSE",21.4887602315006,1476
+"temp",15,"Ensemble","tuned","MAPE",2.39383993909705,1476
+"temp",15,"Ensemble","tuned","sMAPE",2.34482452126334,1476
+"temp",15,"Ensemble","tuned","R2",0.99722246070374,1476
+"temp",15,"Ensemble","tuned","Bias",2.90800338779896,1476
+"temp",15,"Ensemble","tuned","MaxAE",12.386340951821,1476
+"temp",15,"Ensemble","untuned","MAE",3.29785456844445,1476
+"temp",15,"Ensemble","untuned","RMSE",4.67289601516127,1476
+"temp",15,"Ensemble","untuned","MSE",21.8359571685101,1476
+"temp",15,"Ensemble","untuned","MAPE",2.46959982357213,1476
+"temp",15,"Ensemble","untuned","sMAPE",2.41611861676332,1476
+"temp",15,"Ensemble","untuned","R2",0.997177583608659,1476
+"temp",15,"Ensemble","untuned","Bias",2.93228204592681,1476
+"temp",15,"Ensemble","untuned","MaxAE",12.4646422703308,1476
+"temp",15,"Persistence","baseline","MAE",3.27395257452574,1476
+"temp",15,"Persistence","baseline","RMSE",4.32064535682553,1476
+"temp",15,"Persistence","baseline","MSE",18.667976299458,1476
+"temp",15,"Persistence","baseline","MAPE",2.02746614696299,1476
+"temp",15,"Persistence","baseline","sMAPE",1.99895896471787,1476
+"temp",15,"Persistence","baseline","R2",0.997587062390068,1476
+"temp",15,"Persistence","baseline","Bias",1.93456639566396,1476
+"temp",15,"Persistence","baseline","MaxAE",11.711,1476
+"temp",15,"Causal trend","baseline","MAE",0.448131925499602,1476
+"temp",15,"Causal trend","baseline","RMSE",0.864950015069919,1476
+"temp",15,"Causal trend","baseline","MSE",0.748138528569454,1476
+"temp",15,"Causal trend","baseline","MAPE",0.184244861516206,1476
+"temp",15,"Causal trend","baseline","sMAPE",0.184032799193757,1476
+"temp",15,"Causal trend","baseline","R2",0.999903299020522,1476
+"temp",15,"Causal trend","baseline","Bias",0.021546012198184,1476
+"temp",15,"Causal trend","baseline","MaxAE",6.53352552552536,1476
+"temp",30,"Random Forest","untuned","MAE",8.57208973032982,1809
+"temp",30,"Random Forest","untuned","RMSE",10.8042454322064,1809
+"temp",30,"Random Forest","untuned","MSE",116.731719359352,1809
+"temp",30,"Random Forest","untuned","MAPE",7.59052650198702,1809
+"temp",30,"Random Forest","untuned","sMAPE",7.14672703027341,1809
+"temp",30,"Random Forest","untuned","R2",0.985744438658007,1809
+"temp",30,"Random Forest","untuned","Bias",7.90646273604201,1809
+"temp",30,"Random Forest","untuned","MaxAE",24.952858625,1809
+"temp",30,"Random Forest","tuned","MAE",8.0532693993248,1809
+"temp",30,"Random Forest","tuned","RMSE",10.3935045037507,1809
+"temp",30,"Random Forest","tuned","MSE",108.024935869486,1809
+"temp",30,"Random Forest","tuned","MAPE",6.76725721785464,1809
+"temp",30,"Random Forest","tuned","sMAPE",6.4332712006835,1809
+"temp",30,"Random Forest","tuned","R2",0.986807732223907,1809
+"temp",30,"Random Forest","tuned","Bias",7.46606424269262,1809
+"temp",30,"Random Forest","tuned","MaxAE",24.8715744531746,1809
+"temp",30,"Random Forest","calibrated","MAE",8.0532693993248,1809
+"temp",30,"Random Forest","calibrated","RMSE",10.3935045037507,1809
+"temp",30,"Random Forest","calibrated","MSE",108.024935869486,1809
+"temp",30,"Random Forest","calibrated","MAPE",6.76725721785464,1809
+"temp",30,"Random Forest","calibrated","sMAPE",6.4332712006835,1809
+"temp",30,"Random Forest","calibrated","R2",0.986807732223907,1809
+"temp",30,"Random Forest","calibrated","Bias",7.46606424269262,1809
+"temp",30,"Random Forest","calibrated","MaxAE",24.8715744531746,1809
+"temp",30,"XGBoost","untuned","MAE",7.83452660892496,1809
+"temp",30,"XGBoost","untuned","RMSE",10.1430735690993,1809
+"temp",30,"XGBoost","untuned","MSE",102.881941428161,1809
+"temp",30,"XGBoost","untuned","MAPE",6.43531828025383,1809
+"temp",30,"XGBoost","untuned","sMAPE",6.15015778052948,1809
+"temp",30,"XGBoost","untuned","R2",0.987435807207657,1809
+"temp",30,"XGBoost","untuned","Bias",7.39899208778832,1809
+"temp",30,"XGBoost","untuned","MaxAE",24.1999379053116,1809
+"temp",30,"XGBoost","tuned","MAE",7.82798437620303,1809
+"temp",30,"XGBoost","tuned","RMSE",10.2372401621508,1809
+"temp",30,"XGBoost","tuned","MSE",104.801086137552,1809
+"temp",30,"XGBoost","tuned","MAPE",6.31918037690491,1809
+"temp",30,"XGBoost","tuned","sMAPE",6.04714077609244,1809
+"temp",30,"XGBoost","tuned","R2",0.987201436590322,1809
+"temp",30,"XGBoost","tuned","Bias",7.41835423644568,1809
+"temp",30,"XGBoost","tuned","MaxAE",24.5547111883163,1809
+"temp",30,"XGBoost","calibrated","MAE",7.82798437620303,1809
+"temp",30,"XGBoost","calibrated","RMSE",10.2372401621508,1809
+"temp",30,"XGBoost","calibrated","MSE",104.801086137552,1809
+"temp",30,"XGBoost","calibrated","MAPE",6.31918037690491,1809
+"temp",30,"XGBoost","calibrated","sMAPE",6.04714077609244,1809
+"temp",30,"XGBoost","calibrated","R2",0.987201436590322,1809
+"temp",30,"XGBoost","calibrated","Bias",7.41835423644568,1809
+"temp",30,"XGBoost","calibrated","MaxAE",24.5547111883163,1809
+"temp",30,"LightGBM","untuned","MAE",7.93466256956683,1809
+"temp",30,"LightGBM","untuned","RMSE",10.2955500773343,1809
+"temp",30,"LightGBM","untuned","MSE",105.998351394899,1809
+"temp",30,"LightGBM","untuned","MAPE",6.53884305106285,1809
+"temp",30,"LightGBM","untuned","sMAPE",6.2405589256343,1809
+"temp",30,"LightGBM","untuned","R2",0.987055223646553,1809
+"temp",30,"LightGBM","untuned","Bias",7.43926918097865,1809
+"temp",30,"LightGBM","untuned","MaxAE",24.6144112744768,1809
+"temp",30,"LightGBM","tuned","MAE",8.01441792037092,1809
+"temp",30,"LightGBM","tuned","RMSE",10.3624804881199,1809
+"temp",30,"LightGBM","tuned","MSE",107.381001866665,1809
+"temp",30,"LightGBM","tuned","MAPE",6.69617465062739,1809
+"temp",30,"LightGBM","tuned","sMAPE",6.37872924435156,1809
+"temp",30,"LightGBM","tuned","R2",0.986886371009729,1809
+"temp",30,"LightGBM","tuned","Bias",7.58122152427671,1809
+"temp",30,"LightGBM","tuned","MaxAE",24.6544589210027,1809
+"temp",30,"LightGBM","calibrated","MAE",8.01441792037092,1809
+"temp",30,"LightGBM","calibrated","RMSE",10.3624804881199,1809
+"temp",30,"LightGBM","calibrated","MSE",107.381001866665,1809
+"temp",30,"LightGBM","calibrated","MAPE",6.69617465062739,1809
+"temp",30,"LightGBM","calibrated","sMAPE",6.37872924435156,1809
+"temp",30,"LightGBM","calibrated","R2",0.986886371009729,1809
+"temp",30,"LightGBM","calibrated","Bias",7.58122152427671,1809
+"temp",30,"LightGBM","calibrated","MaxAE",24.6544589210027,1809
+"temp",30,"LSTM","untuned","MAE",6.93039904321258,1809
+"temp",30,"LSTM","untuned","RMSE",9.41900088969241,1809
+"temp",30,"LSTM","untuned","MSE",88.7175777600264,1809
+"temp",30,"LSTM","untuned","MAPE",4.86508256696314,1809
+"temp",30,"LSTM","untuned","sMAPE",4.70998112954966,1809
+"temp",30,"LSTM","untuned","R2",0.989165593732259,1809
+"temp",30,"LSTM","untuned","Bias",5.9189623180358,1809
+"temp",30,"LSTM","untuned","MaxAE",23.9018277797699,1809
+"temp",30,"LSTM","tuned","MAE",6.93039904321258,1809
+"temp",30,"LSTM","tuned","RMSE",9.41900088969241,1809
+"temp",30,"LSTM","tuned","MSE",88.7175777600264,1809
+"temp",30,"LSTM","tuned","MAPE",4.86508256696314,1809
+"temp",30,"LSTM","tuned","sMAPE",4.70998112954966,1809
+"temp",30,"LSTM","tuned","R2",0.989165593732259,1809
+"temp",30,"LSTM","tuned","Bias",5.9189623180358,1809
+"temp",30,"LSTM","tuned","MaxAE",23.9018277797699,1809
+"temp",30,"LSTM","calibrated","MAE",6.93039904321258,1809
+"temp",30,"LSTM","calibrated","RMSE",9.41900088969241,1809
+"temp",30,"LSTM","calibrated","MSE",88.7175777600264,1809
+"temp",30,"LSTM","calibrated","MAPE",4.86508256696314,1809
+"temp",30,"LSTM","calibrated","sMAPE",4.70998112954966,1809
+"temp",30,"LSTM","calibrated","R2",0.989165593732259,1809
+"temp",30,"LSTM","calibrated","Bias",5.9189623180358,1809
+"temp",30,"LSTM","calibrated","MaxAE",23.9018277797699,1809
+"temp",30,"Trend residual XGBoost","untuned","MAE",2.67493494855397,1809
+"temp",30,"Trend residual XGBoost","untuned","RMSE",4.3943780576091,1809
+"temp",30,"Trend residual XGBoost","untuned","MSE",19.3105585131963,1809
+"temp",30,"Trend residual XGBoost","untuned","MAPE",1.54271509892639,1809
+"temp",30,"Trend residual XGBoost","untuned","sMAPE",1.51674840383974,1809
+"temp",30,"Trend residual XGBoost","untuned","R2",0.997641747650563,1809
+"temp",30,"Trend residual XGBoost","untuned","Bias",2.30479336481196,1809
+"temp",30,"Trend residual XGBoost","untuned","MaxAE",24.3286764421798,1809
+"temp",30,"Trend residual XGBoost","tuned","MAE",1.44374459994729,1809
+"temp",30,"Trend residual XGBoost","tuned","RMSE",2.72029705468141,1809
+"temp",30,"Trend residual XGBoost","tuned","MSE",7.40001606570834,1809
+"temp",30,"Trend residual XGBoost","tuned","MAPE",0.982731927855646,1809
+"temp",30,"Trend residual XGBoost","tuned","sMAPE",0.974666903943062,1809
+"temp",30,"Trend residual XGBoost","tuned","R2",0.999096292048679,1809
+"temp",30,"Trend residual XGBoost","tuned","Bias",1.09107372830043,1809
+"temp",30,"Trend residual XGBoost","tuned","MaxAE",20.7361000650249,1809
+"temp",30,"Trend residual XGBoost","calibrated","MAE",0.877554420395679,1809
+"temp",30,"Trend residual XGBoost","calibrated","RMSE",2.49194887840582,1809
+"temp",30,"Trend residual XGBoost","calibrated","MSE",6.20980921258805,1809
+"temp",30,"Trend residual XGBoost","calibrated","MAPE",0.378526166236044,1809
+"temp",30,"Trend residual XGBoost","calibrated","sMAPE",0.375296457925617,1809
+"temp",30,"Trend residual XGBoost","calibrated","R2",0.999241643002965,1809
+"temp",30,"Trend residual XGBoost","calibrated","Bias",0.33328031318291,1809
+"temp",30,"Trend residual XGBoost","calibrated","MaxAE",21.0510366209469,1809
+"temp",30,"Ensemble","tuned","MAE",7.9516658679288,1809
+"temp",30,"Ensemble","tuned","RMSE",10.3212943459179,1809
+"temp",30,"Ensemble","tuned","MSE",106.529116975076,1809
+"temp",30,"Ensemble","tuned","MAPE",6.589207207329,1809
+"temp",30,"Ensemble","tuned","sMAPE",6.2834627856665,1809
+"temp",30,"Ensemble","tuned","R2",0.986990405263615,1809
+"temp",30,"Ensemble","tuned","Bias",7.488546667805,1809
+"temp",30,"Ensemble","tuned","MaxAE",24.6935815208312,1809
+"temp",30,"Ensemble","untuned","MAE",8.10446718346855,1809
+"temp",30,"Ensemble","untuned","RMSE",10.388208023725,1809
+"temp",30,"Ensemble","untuned","MSE",107.914865944185,1809
+"temp",30,"Ensemble","untuned","MAPE",6.85145316275353,1809
+"temp",30,"Ensemble","untuned","sMAPE",6.51583176774696,1809
+"temp",30,"Ensemble","untuned","R2",0.986821174230763,1809
+"temp",30,"Ensemble","untuned","Bias",7.58157466826965,1809
+"temp",30,"Ensemble","untuned","MaxAE",24.5890692682628,1809
+"temp",30,"Persistence","baseline","MAE",7.01612548369264,1809
+"temp",30,"Persistence","baseline","RMSE",9.18009088231255,1809
+"temp",30,"Persistence","baseline","MSE",84.274068607518,1809
+"temp",30,"Persistence","baseline","MAPE",4.7954710015269,1809
+"temp",30,"Persistence","baseline","sMAPE",4.6531814076332,1809
+"temp",30,"Persistence","baseline","R2",0.989708245872097,1809
+"temp",30,"Persistence","baseline","Bias",5.32204809286898,1809
+"temp",30,"Persistence","baseline","MaxAE",23.164,1809
+"temp",30,"Causal trend","baseline","MAE",1.01437581768557,1809
+"temp",30,"Causal trend","baseline","RMSE",2.50088263945582,1809
+"temp",30,"Causal trend","baseline","MSE",6.25441397633151,1809
+"temp",30,"Causal trend","baseline","MAPE",0.472962755210627,1809
+"temp",30,"Causal trend","baseline","sMAPE",0.47030264360319,1809
+"temp",30,"Causal trend","baseline","R2",0.999236195760783,1809
+"temp",30,"Causal trend","baseline","Bias",0.0806825081437364,1809
+"temp",30,"Causal trend","baseline","MaxAE",21.156015472921,1809
+"pressure",5,"Random Forest","untuned","MAE",0.0258098862781955,665
+"pressure",5,"Random Forest","untuned","RMSE",0.0337793877972643,665
+"pressure",5,"Random Forest","untuned","MSE",0.00114104703995797,665
+"pressure",5,"Random Forest","untuned","MAPE",1.48892981682265,665
+"pressure",5,"Random Forest","untuned","sMAPE",1.46779003723339,665
+"pressure",5,"Random Forest","untuned","R2",0.998393347365095,665
+"pressure",5,"Random Forest","untuned","Bias",0.013917494924812,665
+"pressure",5,"Random Forest","untuned","MaxAE",0.167075125,665
+"pressure",5,"Random Forest","tuned","MAE",0.0252007238478918,665
+"pressure",5,"Random Forest","tuned","RMSE",0.0328112080608733,665
+"pressure",5,"Random Forest","tuned","MSE",0.00107657537441391,665
+"pressure",5,"Random Forest","tuned","MAPE",1.46334389187404,665
+"pressure",5,"Random Forest","tuned","sMAPE",1.44179664042874,665
+"pressure",5,"Random Forest","tuned","R2",0.998484126770059,665
+"pressure",5,"Random Forest","tuned","Bias",0.0151571822944664,665
+"pressure",5,"Random Forest","tuned","MaxAE",0.163998594661686,665
+"pressure",5,"Random Forest","calibrated","MAE",0.0228053292954383,665
+"pressure",5,"Random Forest","calibrated","RMSE",0.0303411603743529,665
+"pressure",5,"Random Forest","calibrated","MSE",0.000920586012862201,665
+"pressure",5,"Random Forest","calibrated","MAPE",1.30487747211641,665
+"pressure",5,"Random Forest","calibrated","sMAPE",1.28895374280442,665
+"pressure",5,"Random Forest","calibrated","R2",0.998703767775186,665
+"pressure",5,"Random Forest","calibrated","Bias",0.0119823505457294,665
+"pressure",5,"Random Forest","calibrated","MaxAE",0.153499297330843,665
+"pressure",5,"XGBoost","untuned","MAE",0.0288631803554045,665
+"pressure",5,"XGBoost","untuned","RMSE",0.0374611924033416,665
+"pressure",5,"XGBoost","untuned","MSE",0.00140334093628017,665
+"pressure",5,"XGBoost","untuned","MAPE",1.79177760204331,665
+"pressure",5,"XGBoost","untuned","sMAPE",1.75788222289699,665
+"pressure",5,"XGBoost","untuned","R2",0.998024024133985,665
+"pressure",5,"XGBoost","untuned","Bias",0.0230006713179882,665
+"pressure",5,"XGBoost","untuned","MaxAE",0.167943333119154,665
+"pressure",5,"XGBoost","tuned","MAE",0.0217936048411957,665
+"pressure",5,"XGBoost","tuned","RMSE",0.0295996244388778,665
+"pressure",5,"XGBoost","tuned","MSE",0.000876137766922612,665
+"pressure",5,"XGBoost","tuned","MAPE",1.24184854752971,665
+"pressure",5,"XGBoost","tuned","sMAPE",1.2260451799362,665
+"pressure",5,"XGBoost","tuned","R2",0.998766353180481,665
+"pressure",5,"XGBoost","tuned","Bias",0.0129233588683343,665
+"pressure",5,"XGBoost","tuned","MaxAE",0.146248026128858,665
+"pressure",5,"XGBoost","calibrated","MAE",0.0217936048411957,665
+"pressure",5,"XGBoost","calibrated","RMSE",0.0295996244388778,665
+"pressure",5,"XGBoost","calibrated","MSE",0.000876137766922612,665
+"pressure",5,"XGBoost","calibrated","MAPE",1.24184854752971,665
+"pressure",5,"XGBoost","calibrated","sMAPE",1.2260451799362,665
+"pressure",5,"XGBoost","calibrated","R2",0.998766353180481,665
+"pressure",5,"XGBoost","calibrated","Bias",0.0129233588683343,665
+"pressure",5,"XGBoost","calibrated","MaxAE",0.146248026128858,665
+"pressure",5,"LightGBM","untuned","MAE",0.0286996810746105,665
+"pressure",5,"LightGBM","untuned","RMSE",0.0374071397022162,665
+"pressure",5,"LightGBM","untuned","MSE",0.00139929410070112,665
+"pressure",5,"LightGBM","untuned","MAPE",1.7988190633068,665
+"pressure",5,"LightGBM","untuned","sMAPE",1.76406473069599,665
+"pressure",5,"LightGBM","untuned","R2",0.998029722285611,665
+"pressure",5,"LightGBM","untuned","Bias",0.0214483673522087,665
+"pressure",5,"LightGBM","untuned","MaxAE",0.162942431390334,665
+"pressure",5,"LightGBM","tuned","MAE",0.0240094835126668,665
+"pressure",5,"LightGBM","tuned","RMSE",0.031979831568862,665
+"pressure",5,"LightGBM","tuned","MSE",0.00102270962717278,665
+"pressure",5,"LightGBM","tuned","MAPE",1.43107669744394,665
+"pressure",5,"LightGBM","tuned","sMAPE",1.4086047004267,665
+"pressure",5,"LightGBM","tuned","R2",0.998559972499205,665
+"pressure",5,"LightGBM","tuned","Bias",0.0161440395309159,665
+"pressure",5,"LightGBM","tuned","MaxAE",0.158662391397546,665
+"pressure",5,"LightGBM","calibrated","MAE",0.0228142024250125,665
+"pressure",5,"LightGBM","calibrated","RMSE",0.0306704815710498,665
+"pressure",5,"LightGBM","calibrated","MSE",0.000940678439800103,665
+"pressure",5,"LightGBM","calibrated","MAPE",1.3362638632251,665
+"pressure",5,"LightGBM","calibrated","sMAPE",1.31715474099861,665
+"pressure",5,"LightGBM","calibrated","R2",0.998675476609659,665
+"pressure",5,"LightGBM","calibrated","Bias",0.014309909347435,665
+"pressure",5,"LightGBM","calibrated","MaxAE",0.154746793548159,665
+"pressure",5,"LSTM","untuned","MAE",0.108374478163699,665
+"pressure",5,"LSTM","untuned","RMSE",0.132130806769678,665
+"pressure",5,"LSTM","untuned","MSE",0.017458550097606,665
+"pressure",5,"LSTM","untuned","MAPE",6.84746212879463,665
+"pressure",5,"LSTM","untuned","sMAPE",6.5277270226439,665
+"pressure",5,"LSTM","untuned","R2",0.975417467874964,665
+"pressure",5,"LSTM","untuned","Bias",0.0438134198884654,665
+"pressure",5,"LSTM","untuned","MaxAE",0.331773371219635,665
+"pressure",5,"LSTM","tuned","MAE",0.108374478163699,665
+"pressure",5,"LSTM","tuned","RMSE",0.132130806769678,665
+"pressure",5,"LSTM","tuned","MSE",0.017458550097606,665
+"pressure",5,"LSTM","tuned","MAPE",6.84746212879463,665
+"pressure",5,"LSTM","tuned","sMAPE",6.5277270226439,665
+"pressure",5,"LSTM","tuned","R2",0.975417467874964,665
+"pressure",5,"LSTM","tuned","Bias",0.0438134198884654,665
+"pressure",5,"LSTM","tuned","MaxAE",0.331773371219635,665
+"pressure",5,"LSTM","calibrated","MAE",0.0237127819548872,665
+"pressure",5,"LSTM","calibrated","RMSE",0.0311517508167257,665
+"pressure",5,"LSTM","calibrated","MSE",0.000970431578947368,665
+"pressure",5,"LSTM","calibrated","MAPE",1.32831409170176,665
+"pressure",5,"LSTM","calibrated","sMAPE",1.31747386291938,665
+"pressure",5,"LSTM","calibrated","R2",0.998633582666874,665
+"pressure",5,"LSTM","calibrated","Bias",0.00880751879699249,665
+"pressure",5,"LSTM","calibrated","MaxAE",0.143,665
+"pressure",5,"Trend residual XGBoost","untuned","MAE",0.0297971834565429,665
+"pressure",5,"Trend residual XGBoost","untuned","RMSE",0.0389539534410625,665
+"pressure",5,"Trend residual XGBoost","untuned","MSE",0.00151741048868846,665
+"pressure",5,"Trend residual XGBoost","untuned","MAPE",1.8223612210229,665
+"pressure",5,"Trend residual XGBoost","untuned","sMAPE",1.78764911811174,665
+"pressure",5,"Trend residual XGBoost","untuned","R2",0.997863408365729,665
+"pressure",5,"Trend residual XGBoost","untuned","Bias",0.0245880677476847,665
+"pressure",5,"Trend residual XGBoost","untuned","MaxAE",0.1683550323108,665
+"pressure",5,"Trend residual XGBoost","tuned","MAE",0.0233107174074479,665
+"pressure",5,"Trend residual XGBoost","tuned","RMSE",0.0312999985810444,665
+"pressure",5,"Trend residual XGBoost","tuned","MSE",0.000979689911173383,665
+"pressure",5,"Trend residual XGBoost","tuned","MAPE",1.35745525664891,665
+"pressure",5,"Trend residual XGBoost","tuned","sMAPE",1.33774465376129,665
+"pressure",5,"Trend residual XGBoost","tuned","R2",0.998620546461227,665
+"pressure",5,"Trend residual XGBoost","tuned","Bias",0.0151949668364663,665
+"pressure",5,"Trend residual XGBoost","tuned","MaxAE",0.152043440819697,665
+"pressure",5,"Trend residual XGBoost","calibrated","MAE",0.0233107174074479,665
+"pressure",5,"Trend residual XGBoost","calibrated","RMSE",0.0312999985810444,665
+"pressure",5,"Trend residual XGBoost","calibrated","MSE",0.000979689911173383,665
+"pressure",5,"Trend residual XGBoost","calibrated","MAPE",1.35745525664891,665
+"pressure",5,"Trend residual XGBoost","calibrated","sMAPE",1.33774465376129,665
+"pressure",5,"Trend residual XGBoost","calibrated","R2",0.998620546461227,665
+"pressure",5,"Trend residual XGBoost","calibrated","Bias",0.0151949668364663,665
+"pressure",5,"Trend residual XGBoost","calibrated","MaxAE",0.152043440819697,665
+"pressure",5,"Ensemble","tuned","MAE",0.02331021901262,665
+"pressure",5,"Ensemble","tuned","RMSE",0.0311393477099158,665
+"pressure",5,"Ensemble","tuned","MSE",0.000969658975799041,665
+"pressure",5,"Ensemble","tuned","MAPE",1.35845040760224,665
+"pressure",5,"Ensemble","tuned","sMAPE",1.33877366196613,665
+"pressure",5,"Ensemble","tuned","R2",0.998634670531651,665
+"pressure",5,"Ensemble","tuned","Bias",0.0147415268979055,665
+"pressure",5,"Ensemble","tuned","MaxAE",0.156303004062697,665
+"pressure",5,"Ensemble","untuned","MAE",0.0269186939705051,665
+"pressure",5,"Ensemble","untuned","RMSE",0.0351468155802708,665
+"pressure",5,"Ensemble","untuned","MSE",0.00123529864543357,665
+"pressure",5,"Ensemble","untuned","MAPE",1.64713733534435,665
+"pressure",5,"Ensemble","untuned","sMAPE",1.61810571970344,665
+"pressure",5,"Ensemble","untuned","R2",0.998260636280469,665
+"pressure",5,"Ensemble","untuned","Bias",0.0194555111983364,665
+"pressure",5,"Ensemble","untuned","MaxAE",0.165986963169829,665
+"pressure",5,"Persistence","baseline","MAE",0.0237127819548872,665
+"pressure",5,"Persistence","baseline","RMSE",0.0311517508167257,665
+"pressure",5,"Persistence","baseline","MSE",0.000970431578947368,665
+"pressure",5,"Persistence","baseline","MAPE",1.32831409170176,665
+"pressure",5,"Persistence","baseline","sMAPE",1.31747386291938,665
+"pressure",5,"Persistence","baseline","R2",0.998633582666874,665
+"pressure",5,"Persistence","baseline","Bias",0.00880751879699249,665
+"pressure",5,"Persistence","baseline","MaxAE",0.143,665
+"pressure",5,"Causal trend","baseline","MAE",0.0408111050903487,665
+"pressure",5,"Causal trend","baseline","RMSE",0.0530582829862499,665
+"pressure",5,"Causal trend","baseline","MSE",0.00281518139344897,665
+"pressure",5,"Causal trend","baseline","MAPE",2.31374698897773,665
+"pressure",5,"Causal trend","baseline","sMAPE",2.3151456237857,665
+"pressure",5,"Causal trend","baseline","R2",0.996036080507524,665
+"pressure",5,"Causal trend","baseline","Bias",0.00488408380615165,665
+"pressure",5,"Causal trend","baseline","MaxAE",0.204101325994516,665
+"pressure",15,"Random Forest","untuned","MAE",0.0449285966294039,1476
+"pressure",15,"Random Forest","untuned","RMSE",0.0554988474066372,1476
+"pressure",15,"Random Forest","untuned","MSE",0.0030801220634652,1476
+"pressure",15,"Random Forest","untuned","MAPE",2.38592851282344,1476
+"pressure",15,"Random Forest","untuned","sMAPE",2.33859964970073,1476
+"pressure",15,"Random Forest","untuned","R2",0.995367410247689,1476
+"pressure",15,"Random Forest","untuned","Bias",0.0237241201163054,1476
+"pressure",15,"Random Forest","untuned","MaxAE",0.180326583333333,1476
+"pressure",15,"Random Forest","tuned","MAE",0.0450419822722669,1476
+"pressure",15,"Random Forest","tuned","RMSE",0.0549011849193891,1476
+"pressure",15,"Random Forest","tuned","MSE",0.00301414010555296,1476
+"pressure",15,"Random Forest","tuned","MAPE",2.36736903691209,1476
+"pressure",15,"Random Forest","tuned","sMAPE",2.32233973135962,1476
+"pressure",15,"Random Forest","tuned","R2",0.995466648958287,1476
+"pressure",15,"Random Forest","tuned","Bias",0.0258865049127396,1476
+"pressure",15,"Random Forest","tuned","MaxAE",0.172524898965857,1476
+"pressure",15,"Random Forest","calibrated","MAE",0.0450419822722669,1476
+"pressure",15,"Random Forest","calibrated","RMSE",0.0549011849193891,1476
+"pressure",15,"Random Forest","calibrated","MSE",0.00301414010555296,1476
+"pressure",15,"Random Forest","calibrated","MAPE",2.36736903691209,1476
+"pressure",15,"Random Forest","calibrated","sMAPE",2.32233973135962,1476
+"pressure",15,"Random Forest","calibrated","R2",0.995466648958287,1476
+"pressure",15,"Random Forest","calibrated","Bias",0.0258865049127396,1476
+"pressure",15,"Random Forest","calibrated","MaxAE",0.172524898965857,1476
+"pressure",15,"XGBoost","untuned","MAE",0.0466536607366701,1476
+"pressure",15,"XGBoost","untuned","RMSE",0.0563390412581228,1476
+"pressure",15,"XGBoost","untuned","MSE",0.00317408756988446,1476
+"pressure",15,"XGBoost","untuned","MAPE",2.63535284031951,1476
+"pressure",15,"XGBoost","untuned","sMAPE",2.57477407509671,1476
+"pressure",15,"XGBoost","untuned","R2",0.995226083497275,1476
+"pressure",15,"XGBoost","untuned","Bias",0.0262217815779863,1476
+"pressure",15,"XGBoost","untuned","MaxAE",0.191817295581102,1476
+"pressure",15,"XGBoost","tuned","MAE",0.048545466846177,1476
+"pressure",15,"XGBoost","tuned","RMSE",0.0595368861631976,1476
+"pressure",15,"XGBoost","tuned","MSE",0.00354464081400955,1476
+"pressure",15,"XGBoost","tuned","MAPE",2.73483449248815,1476
+"pressure",15,"XGBoost","tuned","sMAPE",2.66717985359986,1476
+"pressure",15,"XGBoost","tuned","R2",0.99466876105159,1476
+"pressure",15,"XGBoost","tuned","Bias",0.0327375524042779,1476
+"pressure",15,"XGBoost","tuned","MaxAE",0.190189369797707,1476
+"pressure",15,"XGBoost","calibrated","MAE",0.048545466846177,1476
+"pressure",15,"XGBoost","calibrated","RMSE",0.0595368861631976,1476
+"pressure",15,"XGBoost","calibrated","MSE",0.00354464081400955,1476
+"pressure",15,"XGBoost","calibrated","MAPE",2.73483449248815,1476
+"pressure",15,"XGBoost","calibrated","sMAPE",2.66717985359986,1476
+"pressure",15,"XGBoost","calibrated","R2",0.99466876105159,1476
+"pressure",15,"XGBoost","calibrated","Bias",0.0327375524042779,1476
+"pressure",15,"XGBoost","calibrated","MaxAE",0.190189369797707,1476
+"pressure",15,"LightGBM","untuned","MAE",0.0513412445996571,1476
+"pressure",15,"LightGBM","untuned","RMSE",0.0621024681335001,1476
+"pressure",15,"LightGBM","untuned","MSE",0.0038567165482724,1476
+"pressure",15,"LightGBM","untuned","MAPE",2.89729571542268,1476
+"pressure",15,"LightGBM","untuned","sMAPE",2.82259100086908,1476
+"pressure",15,"LightGBM","untuned","R2",0.994199390416692,1476
+"pressure",15,"LightGBM","untuned","Bias",0.0333610591853181,1476
+"pressure",15,"LightGBM","untuned","MaxAE",0.198996960605252,1476
+"pressure",15,"LightGBM","tuned","MAE",0.0513412445996571,1476
+"pressure",15,"LightGBM","tuned","RMSE",0.0621024681335001,1476
+"pressure",15,"LightGBM","tuned","MSE",0.0038567165482724,1476
+"pressure",15,"LightGBM","tuned","MAPE",2.89729571542268,1476
+"pressure",15,"LightGBM","tuned","sMAPE",2.82259100086908,1476
+"pressure",15,"LightGBM","tuned","R2",0.994199390416692,1476
+"pressure",15,"LightGBM","tuned","Bias",0.0333610591853181,1476
+"pressure",15,"LightGBM","tuned","MaxAE",0.198996960605252,1476
+"pressure",15,"LightGBM","calibrated","MAE",0.0513412445996571,1476
+"pressure",15,"LightGBM","calibrated","RMSE",0.0621024681335001,1476
+"pressure",15,"LightGBM","calibrated","MSE",0.0038567165482724,1476
+"pressure",15,"LightGBM","calibrated","MAPE",2.89729571542268,1476
+"pressure",15,"LightGBM","calibrated","sMAPE",2.82259100086908,1476
+"pressure",15,"LightGBM","calibrated","R2",0.994199390416692,1476
+"pressure",15,"LightGBM","calibrated","Bias",0.0333610591853181,1476
+"pressure",15,"LightGBM","calibrated","MaxAE",0.198996960605252,1476
+"pressure",15,"LSTM","untuned","MAE",0.0634553651862821,1476
+"pressure",15,"LSTM","untuned","RMSE",0.08421679252649,1476
+"pressure",15,"LSTM","untuned","MSE",0.00709246814344985,1476
+"pressure",15,"LSTM","untuned","MAPE",3.55758768666777,1476
+"pressure",15,"LSTM","untuned","sMAPE",3.45725791198077,1476
+"pressure",15,"LSTM","untuned","R2",0.989332729494827,1476
+"pressure",15,"LSTM","untuned","Bias",0.023321531542602,1476
+"pressure",15,"LSTM","untuned","MaxAE",0.418397772550583,1476
+"pressure",15,"LSTM","tuned","MAE",0.0634553651862821,1476
+"pressure",15,"LSTM","tuned","RMSE",0.08421679252649,1476
+"pressure",15,"LSTM","tuned","MSE",0.00709246814344985,1476
+"pressure",15,"LSTM","tuned","MAPE",3.55758768666777,1476
+"pressure",15,"LSTM","tuned","sMAPE",3.45725791198077,1476
+"pressure",15,"LSTM","tuned","R2",0.989332729494827,1476
+"pressure",15,"LSTM","tuned","Bias",0.023321531542602,1476
+"pressure",15,"LSTM","tuned","MaxAE",0.418397772550583,1476
+"pressure",15,"LSTM","calibrated","MAE",0.0381080045673301,1476
+"pressure",15,"LSTM","calibrated","RMSE",0.0481154128337411,1476
+"pressure",15,"LSTM","calibrated","MSE",0.00231509295216133,1476
+"pressure",15,"LSTM","calibrated","MAPE",2.02615640786165,1476
+"pressure",15,"LSTM","calibrated","sMAPE",1.99266952717413,1476
+"pressure",15,"LSTM","calibrated","R2",0.996518035433387,1476
+"pressure",15,"LSTM","calibrated","Bias",0.0196352609344311,1476
+"pressure",15,"LSTM","calibrated","MaxAE",0.20060952758789,1476
+"pressure",15,"Trend residual XGBoost","untuned","MAE",0.0491458761610126,1476
+"pressure",15,"Trend residual XGBoost","untuned","RMSE",0.0600165102465929,1476
+"pressure",15,"Trend residual XGBoost","untuned","MSE",0.00360198150217939,1476
+"pressure",15,"Trend residual XGBoost","untuned","MAPE",2.76239135442056,1476
+"pressure",15,"Trend residual XGBoost","untuned","sMAPE",2.69547867640034,1476
+"pressure",15,"Trend residual XGBoost","untuned","R2",0.994582519052431,1476
+"pressure",15,"Trend residual XGBoost","untuned","Bias",0.0310507411969689,1476
+"pressure",15,"Trend residual XGBoost","untuned","MaxAE",0.338749262722343,1476
+"pressure",15,"Trend residual XGBoost","tuned","MAE",0.0491458761610126,1476
+"pressure",15,"Trend residual XGBoost","tuned","RMSE",0.0600165102465929,1476
+"pressure",15,"Trend residual XGBoost","tuned","MSE",0.00360198150217939,1476
+"pressure",15,"Trend residual XGBoost","tuned","MAPE",2.76239135442056,1476
+"pressure",15,"Trend residual XGBoost","tuned","sMAPE",2.69547867640034,1476
+"pressure",15,"Trend residual XGBoost","tuned","R2",0.994582519052431,1476
+"pressure",15,"Trend residual XGBoost","tuned","Bias",0.0310507411969689,1476
+"pressure",15,"Trend residual XGBoost","tuned","MaxAE",0.338749262722343,1476
+"pressure",15,"Trend residual XGBoost","calibrated","MAE",0.0491458761610126,1476
+"pressure",15,"Trend residual XGBoost","calibrated","RMSE",0.0600165102465929,1476
+"pressure",15,"Trend residual XGBoost","calibrated","MSE",0.00360198150217939,1476
+"pressure",15,"Trend residual XGBoost","calibrated","MAPE",2.76239135442056,1476
+"pressure",15,"Trend residual XGBoost","calibrated","sMAPE",2.69547867640034,1476
+"pressure",15,"Trend residual XGBoost","calibrated","R2",0.994582519052431,1476
+"pressure",15,"Trend residual XGBoost","calibrated","Bias",0.0310507411969689,1476
+"pressure",15,"Trend residual XGBoost","calibrated","MaxAE",0.338749262722343,1476
+"pressure",15,"Ensemble","tuned","MAE",0.048180566549549,1476
+"pressure",15,"Ensemble","tuned","RMSE",0.0584713571073396,1476
+"pressure",15,"Ensemble","tuned","MSE",0.00341889960197403,1476
+"pressure",15,"Ensemble","tuned","MAPE",2.6608659350347,1476
+"pressure",15,"Ensemble","tuned","sMAPE",2.59947784114295,1476
+"pressure",15,"Ensemble","tuned","R2",0.994857879352201,1476
+"pressure",15,"Ensemble","tuned","Bias",0.0306617055007785,1476
+"pressure",15,"Ensemble","tuned","MaxAE",0.187237076456272,1476
+"pressure",15,"Ensemble","untuned","MAE",0.0471930343853889,1476
+"pressure",15,"Ensemble","untuned","RMSE",0.0567042886442777,1476
+"pressure",15,"Ensemble","untuned","MSE",0.00321537635065356,1476
+"pressure",15,"Ensemble","untuned","MAPE",2.62089123598527,1476
+"pressure",15,"Ensemble","untuned","sMAPE",2.56156143536183,1476
+"pressure",15,"Ensemble","untuned","R2",0.995163984015912,1476
+"pressure",15,"Ensemble","untuned","Bias",0.02776898695987,1476
+"pressure",15,"Ensemble","untuned","MaxAE",0.187343932617674,1476
+"pressure",15,"Persistence","baseline","MAE",0.0384322493224932,1476
+"pressure",15,"Persistence","baseline","RMSE",0.0486984387879058,1476
+"pressure",15,"Persistence","baseline","MSE",0.0023715379403794,1476
+"pressure",15,"Persistence","baseline","MAPE",1.89037341596381,1476
+"pressure",15,"Persistence","baseline","sMAPE",1.86712466139908,1476
+"pressure",15,"Persistence","baseline","R2",0.996433140592013,1476
+"pressure",15,"Persistence","baseline","Bias",0.0184065040650406,1476
+"pressure",15,"Persistence","baseline","MaxAE",0.148,1476
+"pressure",15,"Causal trend","baseline","MAE",0.091987436742984,1476
+"pressure",15,"Causal trend","baseline","RMSE",0.122672648010537,1476
+"pressure",15,"Causal trend","baseline","MSE",0.015048578569917,1476
+"pressure",15,"Causal trend","baseline","MAPE",4.63784002513015,1476
+"pressure",15,"Causal trend","baseline","sMAPE",4.68070623464801,1476
+"pressure",15,"Causal trend","baseline","R2",0.977366516834917,1476
+"pressure",15,"Causal trend","baseline","Bias",0.00446886476053791,1476
+"pressure",15,"Causal trend","baseline","MaxAE",0.586249249249237,1476
+"pressure",30,"Random Forest","untuned","MAE",0.0846604236686936,1809
+"pressure",30,"Random Forest","untuned","RMSE",0.102756697492265,1809
+"pressure",30,"Random Forest","untuned","MSE",0.0105589388795168,1809
+"pressure",30,"Random Forest","untuned","MAPE",4.80822883495119,1809
+"pressure",30,"Random Forest","untuned","sMAPE",4.65046497846824,1809
+"pressure",30,"Random Forest","untuned","R2",0.985308768142632,1809
+"pressure",30,"Random Forest","untuned","Bias",0.0719143492260918,1809
+"pressure",30,"Random Forest","untuned","MaxAE",0.307321875,1809
+"pressure",30,"Random Forest","tuned","MAE",0.0838613919054389,1809
+"pressure",30,"Random Forest","tuned","RMSE",0.102006486264259,1809
+"pressure",30,"Random Forest","tuned","MSE",0.0104053232399805,1809
+"pressure",30,"Random Forest","tuned","MAPE",4.7652003966778,1809
+"pressure",30,"Random Forest","tuned","sMAPE",4.61049309697743,1809
+"pressure",30,"Random Forest","tuned","R2",0.985522502022816,1809
+"pressure",30,"Random Forest","tuned","Bias",0.0720151029999933,1809
+"pressure",30,"Random Forest","tuned","MaxAE",0.269383637306245,1809
+"pressure",30,"Random Forest","calibrated","MAE",0.0764870675243908,1809
+"pressure",30,"Random Forest","calibrated","RMSE",0.0936940394549479,1809
+"pressure",30,"Random Forest","calibrated","MSE",0.00877857302938534,1809
+"pressure",30,"Random Forest","calibrated","MAPE",4.14457578486293,1809
+"pressure",30,"Random Forest","calibrated","sMAPE",4.02986706740478,1809
+"pressure",30,"Random Forest","calibrated","R2",0.987785888977753,1809
+"pressure",30,"Random Forest","calibrated","Bias",0.060827894230787,1809
+"pressure",30,"Random Forest","calibrated","MaxAE",0.245669118920634,1809
+"pressure",30,"XGBoost","untuned","MAE",0.0907915852565353,1809
+"pressure",30,"XGBoost","untuned","RMSE",0.109929833230371,1809
+"pressure",30,"XGBoost","untuned","MSE",0.0120845682340573,1809
+"pressure",30,"XGBoost","untuned","MAPE",5.16467407132988,1809
+"pressure",30,"XGBoost","untuned","sMAPE",4.98464274191532,1809
+"pressure",30,"XGBoost","untuned","R2",0.983186076191129,1809
+"pressure",30,"XGBoost","untuned","Bias",0.0785803826400269,1809
+"pressure",30,"XGBoost","untuned","MaxAE",0.289836488842964,1809
+"pressure",30,"XGBoost","tuned","MAE",0.0799282017319214,1809
+"pressure",30,"XGBoost","tuned","RMSE",0.0973230430805968,1809
+"pressure",30,"XGBoost","tuned","MSE",0.0094717747144677,1809
+"pressure",30,"XGBoost","tuned","MAPE",4.3960597685028,1809
+"pressure",30,"XGBoost","tuned","sMAPE",4.26691879935356,1809
+"pressure",30,"XGBoost","tuned","R2",0.986821399383139,1809
+"pressure",30,"XGBoost","tuned","Bias",0.0657334609240295,1809
+"pressure",30,"XGBoost","tuned","MaxAE",0.250730962432921,1809
+"pressure",30,"XGBoost","calibrated","MAE",0.0799282017319214,1809
+"pressure",30,"XGBoost","calibrated","RMSE",0.0973230430805968,1809
+"pressure",30,"XGBoost","calibrated","MSE",0.0094717747144677,1809
+"pressure",30,"XGBoost","calibrated","MAPE",4.3960597685028,1809
+"pressure",30,"XGBoost","calibrated","sMAPE",4.26691879935356,1809
+"pressure",30,"XGBoost","calibrated","R2",0.986821399383139,1809
+"pressure",30,"XGBoost","calibrated","Bias",0.0657334609240295,1809
+"pressure",30,"XGBoost","calibrated","MaxAE",0.250730962432921,1809
+"pressure",30,"LightGBM","untuned","MAE",0.0923850433381847,1809
+"pressure",30,"LightGBM","untuned","RMSE",0.109675435289251,1809
+"pressure",30,"LightGBM","untuned","MSE",0.0120287011058867,1809
+"pressure",30,"LightGBM","untuned","MAPE",5.43131755248289,1809
+"pressure",30,"LightGBM","untuned","sMAPE",5.22876032825847,1809
+"pressure",30,"LightGBM","untuned","R2",0.983263807196349,1809
+"pressure",30,"LightGBM","untuned","Bias",0.0802822273209897,1809
+"pressure",30,"LightGBM","untuned","MaxAE",0.263869515118586,1809
+"pressure",30,"LightGBM","tuned","MAE",0.0845665418278687,1809
+"pressure",30,"LightGBM","tuned","RMSE",0.102057066682538,1809
+"pressure",30,"LightGBM","tuned","MSE",0.0104156448598441,1809
+"pressure",30,"LightGBM","tuned","MAPE",4.82713038610658,1809
+"pressure",30,"LightGBM","tuned","sMAPE",4.66874798929443,1809
+"pressure",30,"LightGBM","tuned","R2",0.985508140985946,1809
+"pressure",30,"LightGBM","tuned","Bias",0.0722968600569972,1809
+"pressure",30,"LightGBM","tuned","MaxAE",0.259062051920685,1809
+"pressure",30,"LightGBM","calibrated","MAE",0.0768772447256212,1809
+"pressure",30,"LightGBM","calibrated","RMSE",0.0938063138223284,1809
+"pressure",30,"LightGBM","calibrated","MSE",0.00879962451293317,1809
+"pressure",30,"LightGBM","calibrated","MAPE",4.17670911778679,1809
+"pressure",30,"LightGBM","calibrated","sMAPE",4.06043163362198,1809
+"pressure",30,"LightGBM","calibrated","R2",0.987756598891953,1809
+"pressure",30,"LightGBM","calibrated","Bias",0.060968772759289,1809
+"pressure",30,"LightGBM","calibrated","MaxAE",0.246417098501494,1809
+"pressure",30,"LSTM","untuned","MAE",0.0883595729010429,1809
+"pressure",30,"LSTM","untuned","RMSE",0.112360701382895,1809
+"pressure",30,"LSTM","untuned","MSE",0.0126249272152562,1809
+"pressure",30,"LSTM","untuned","MAPE",5.51309773548082,1809
+"pressure",30,"LSTM","untuned","sMAPE",5.28388779722313,1809
+"pressure",30,"LSTM","untuned","R2",0.982434245048854,1809
+"pressure",30,"LSTM","untuned","Bias",0.0542159326230895,1809
+"pressure",30,"LSTM","untuned","MaxAE",0.56266618847847,1809
+"pressure",30,"LSTM","tuned","MAE",0.0883595729010429,1809
+"pressure",30,"LSTM","tuned","RMSE",0.112360701382895,1809
+"pressure",30,"LSTM","tuned","MSE",0.0126249272152562,1809
+"pressure",30,"LSTM","tuned","MAPE",5.51309773548082,1809
+"pressure",30,"LSTM","tuned","sMAPE",5.28388779722313,1809
+"pressure",30,"LSTM","tuned","R2",0.982434245048854,1809
+"pressure",30,"LSTM","tuned","Bias",0.0542159326230895,1809
+"pressure",30,"LSTM","tuned","MaxAE",0.56266618847847,1809
+"pressure",30,"LSTM","calibrated","MAE",0.068566255575242,1809
+"pressure",30,"LSTM","calibrated","RMSE",0.0819680418997322,1809
+"pressure",30,"LSTM","calibrated","MSE",0.00671875989287625,1809
+"pressure",30,"LSTM","calibrated","MAPE",3.83444758267847,1809
+"pressure",30,"LSTM","calibrated","sMAPE",3.73256393429264,1809
+"pressure",30,"LSTM","calibrated","R2",0.990651820177526,1809
+"pressure",30,"LSTM","calibrated","Bias",0.050784497251958,1809
+"pressure",30,"LSTM","calibrated","MaxAE",0.313166547119617,1809
+"pressure",30,"Trend residual XGBoost","untuned","MAE",0.0957582672231676,1809
+"pressure",30,"Trend residual XGBoost","untuned","RMSE",0.122366494158352,1809
+"pressure",30,"Trend residual XGBoost","untuned","MSE",0.014973558892606,1809
+"pressure",30,"Trend residual XGBoost","untuned","MAPE",5.2127073138214,1809
+"pressure",30,"Trend residual XGBoost","untuned","sMAPE",5.0363279979458,1809
+"pressure",30,"Trend residual XGBoost","untuned","R2",0.97916646474316,1809
+"pressure",30,"Trend residual XGBoost","untuned","Bias",0.0781388731663361,1809
+"pressure",30,"Trend residual XGBoost","untuned","MaxAE",0.590260077427145,1809
+"pressure",30,"Trend residual XGBoost","tuned","MAE",0.0834007178515258,1809
+"pressure",30,"Trend residual XGBoost","tuned","RMSE",0.100989759464628,1809
+"pressure",30,"Trend residual XGBoost","tuned","MSE",0.0101989315167235,1809
+"pressure",30,"Trend residual XGBoost","tuned","MAPE",4.68582809977154,1809
+"pressure",30,"Trend residual XGBoost","tuned","sMAPE",4.5403918701042,1809
+"pressure",30,"Trend residual XGBoost","tuned","R2",0.98580966616823,1809
+"pressure",30,"Trend residual XGBoost","tuned","Bias",0.0684388144837197,1809
+"pressure",30,"Trend residual XGBoost","tuned","MaxAE",0.287962838736335,1809
+"pressure",30,"Trend residual XGBoost","calibrated","MAE",0.0834007178515258,1809
+"pressure",30,"Trend residual XGBoost","calibrated","RMSE",0.100989759464628,1809
+"pressure",30,"Trend residual XGBoost","calibrated","MSE",0.0101989315167235,1809
+"pressure",30,"Trend residual XGBoost","calibrated","MAPE",4.68582809977154,1809
+"pressure",30,"Trend residual XGBoost","calibrated","sMAPE",4.5403918701042,1809
+"pressure",30,"Trend residual XGBoost","calibrated","R2",0.98580966616823,1809
+"pressure",30,"Trend residual XGBoost","calibrated","Bias",0.0684388144837197,1809
+"pressure",30,"Trend residual XGBoost","calibrated","MaxAE",0.287962838736335,1809
+"pressure",30,"Ensemble","tuned","MAE",0.0827127928541099,1809
+"pressure",30,"Ensemble","tuned","RMSE",0.10028373180003,1809
+"pressure",30,"Ensemble","tuned","MSE",0.0100568268637403,1809
+"pressure",30,"Ensemble","tuned","MAPE",4.66005137259903,1809
+"pressure",30,"Ensemble","tuned","sMAPE",4.51356909149517,1809
+"pressure",30,"Ensemble","tuned","R2",0.986007384180315,1809
+"pressure",30,"Ensemble","tuned","Bias",0.0700151413270066,1809
+"pressure",30,"Ensemble","tuned","MaxAE",0.257050124027909,1809
+"pressure",30,"Ensemble","untuned","MAE",0.0891703785585423,1809
+"pressure",30,"Ensemble","untuned","RMSE",0.107212296662759,1809
+"pressure",30,"Ensemble","untuned","MSE",0.0114944765557034,1809
+"pressure",30,"Ensemble","untuned","MAPE",5.13123921261881,1809
+"pressure",30,"Ensemble","untuned","sMAPE",4.95237736447255,1809
+"pressure",30,"Ensemble","untuned","R2",0.984007103167677,1809
+"pressure",30,"Ensemble","untuned","Bias",0.0769256530623695,1809
+"pressure",30,"Ensemble","untuned","MaxAE",0.283371683190273,1809
+"pressure",30,"Persistence","baseline","MAE",0.0701304588170261,1809
+"pressure",30,"Persistence","baseline","RMSE",0.0875223291417505,1809
+"pressure",30,"Persistence","baseline","MSE",0.0076601580983969,1809
+"pressure",30,"Persistence","baseline","MAPE",3.5986377555739,1809
+"pressure",30,"Persistence","baseline","sMAPE",3.51249623173861,1809
+"pressure",30,"Persistence","baseline","R2",0.989342001126083,1809
+"pressure",30,"Persistence","baseline","Bias",0.0496406854615809,1809
+"pressure",30,"Persistence","baseline","MaxAE",0.239,1809
+"pressure",30,"Causal trend","baseline","MAE",0.175859645852042,1809
+"pressure",30,"Causal trend","baseline","RMSE",0.23228031947647,1809
+"pressure",30,"Causal trend","baseline","MSE",0.053954146816091,1809
+"pressure",30,"Causal trend","baseline","MAPE",10.0630325072168,1809
+"pressure",30,"Causal trend","baseline","sMAPE",10.3006661292059,1809
+"pressure",30,"Causal trend","baseline","R2",0.92493063085351,1809
+"pressure",30,"Causal trend","baseline","Bias",0.0037706354451167,1809
+"pressure",30,"Causal trend","baseline","MaxAE",1.10627120340248,1809

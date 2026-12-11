@@ -1,0 +1,325 @@
+"target","horizon","model","param","cv_rmse"
+"temp",5,"Random Forest","mtry_fraction=0.6;min_node=5;trees=400;sample_fraction=1",0.0986407490416212
+"temp",5,"Random Forest","mtry_fraction=0.35;min_node=5;trees=500;sample_fraction=0.85",0.0988976603755561
+"temp",5,"Random Forest","mtry_fraction=0.8;min_node=5;trees=500;sample_fraction=0.85",0.0947903176121463
+"temp",5,"Random Forest","mtry_fraction=0.5;min_node=10;trees=500;sample_fraction=0.8",0.096403983235548
+"temp",5,"Random Forest","mtry_fraction=0.7;min_node=15;trees=500;sample_fraction=0.8",0.0929368480637759
+"temp",5,"Random Forest","mtry_fraction=0.35;min_node=20;trees=500;sample_fraction=0.7",0.0958954711227096
+"temp",5,"Random Forest","mtry_fraction=0.8;min_node=10;trees=500;sample_fraction=0.7",0.0940448703868867
+"temp",5,"Random Forest","mtry_fraction=0.5;min_node=3;trees=500;sample_fraction=0.9",0.0975260107943081
+"temp",5,"Random Forest","mtry_fraction=0.25;min_node=30;trees=700;sample_fraction=0.7",0.0983165763605193
+"temp",5,"Random Forest","mtry_fraction=0.5;min_node=30;trees=700;sample_fraction=0.75",0.095432623307257
+"temp",5,"Random Forest","mtry_fraction=0.7;min_node=40;trees=700;sample_fraction=0.65",0.0916432622120518
+"temp",5,"Random Forest","mtry_fraction=0.35;min_node=50;trees=800;sample_fraction=0.7",0.0957443916088571
+"temp",5,"XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.133805179394004
+"temp",5,"XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.11797836483838
+"temp",5,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.119235056365242
+"temp",5,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.11175684765253
+"temp",5,"XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.128130532052176
+"temp",5,"XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.130533293990355
+"temp",5,"XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.0889436593408433
+"temp",5,"XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.0858944565576752
+"temp",5,"XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.124863545717701
+"temp",5,"XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.106621336455136
+"temp",5,"XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.0759246581667672
+"temp",5,"XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.0864935907786517
+"temp",5,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.0751063704567118
+"temp",5,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.0812580469044874
+"temp",5,"LightGBM","nrounds=200;lr=0.05;leaves=15;min_leaf=25;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=1",0.112859933889174
+"temp",5,"LightGBM","nrounds=350;lr=0.025;leaves=7;min_leaf=40;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=5",0.0999007002021852
+"temp",5,"LightGBM","nrounds=400;lr=0.02;leaves=15;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.100695440510953
+"temp",5,"LightGBM","nrounds=300;lr=0.03;leaves=31;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.103548149990151
+"temp",5,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.0944307912017055
+"temp",5,"LightGBM","nrounds=350;lr=0.025;leaves=15;min_leaf=70;feature_fraction=0.7;bagging_fraction=0.7;lambda_l2=5",0.0980145592983934
+"temp",5,"LightGBM","nrounds=250;lr=0.04;leaves=7;min_leaf=30;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=3",0.103473102266366
+"temp",5,"LightGBM","nrounds=400;lr=0.02;leaves=31;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.0953364843448665
+"temp",5,"LightGBM","nrounds=600;lr=0.01;leaves=7;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0887622766175186
+"temp",5,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=120;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=30",0.0841911221037493
+"temp",5,"LightGBM","nrounds=450;lr=0.02;leaves=15;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0949577081376915
+"temp",5,"LightGBM","nrounds=350;lr=0.03;leaves=7;min_leaf=70;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0982621108691285
+"temp",5,"LSTM","12",0.140893090540494
+"temp",5,"LSTM","24",0.12937219354582
+"temp",5,"Trend residual XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.12280376110344
+"temp",5,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.125864426542454
+"temp",5,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.130119705825127
+"temp",5,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.126157605497711
+"temp",5,"Trend residual XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.154937317981495
+"temp",5,"Trend residual XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.137134513293728
+"temp",5,"Trend residual XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.106618104749749
+"temp",5,"Trend residual XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.128801777765617
+"temp",5,"Trend residual XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.138348494539193
+"temp",5,"Trend residual XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.118060112980261
+"temp",5,"Trend residual XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.089083626047546
+"temp",5,"Trend residual XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.0907329521655228
+"temp",5,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.0689429385964961
+"temp",5,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.0783878024907372
+"temp",15,"Random Forest","mtry_fraction=0.6;min_node=5;trees=400;sample_fraction=1",0.30303913639034
+"temp",15,"Random Forest","mtry_fraction=0.35;min_node=5;trees=500;sample_fraction=0.85",0.317739056636331
+"temp",15,"Random Forest","mtry_fraction=0.8;min_node=5;trees=500;sample_fraction=0.85",0.314724417686826
+"temp",15,"Random Forest","mtry_fraction=0.5;min_node=10;trees=500;sample_fraction=0.8",0.317356062099704
+"temp",15,"Random Forest","mtry_fraction=0.7;min_node=15;trees=500;sample_fraction=0.8",0.315606822432912
+"temp",15,"Random Forest","mtry_fraction=0.35;min_node=20;trees=500;sample_fraction=0.7",0.31774624038317
+"temp",15,"Random Forest","mtry_fraction=0.8;min_node=10;trees=500;sample_fraction=0.7",0.318487524136304
+"temp",15,"Random Forest","mtry_fraction=0.5;min_node=3;trees=500;sample_fraction=0.9",0.313537800381078
+"temp",15,"Random Forest","mtry_fraction=0.25;min_node=30;trees=700;sample_fraction=0.7",0.316542879177559
+"temp",15,"Random Forest","mtry_fraction=0.5;min_node=30;trees=700;sample_fraction=0.75",0.320462311954829
+"temp",15,"Random Forest","mtry_fraction=0.7;min_node=40;trees=700;sample_fraction=0.65",0.319579369598439
+"temp",15,"Random Forest","mtry_fraction=0.35;min_node=50;trees=800;sample_fraction=0.7",0.321523506190448
+"temp",15,"XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.323150590429867
+"temp",15,"XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.300723235949891
+"temp",15,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.316510358861094
+"temp",15,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.288712174725859
+"temp",15,"XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.28254320259568
+"temp",15,"XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.322019727060324
+"temp",15,"XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.301627474433029
+"temp",15,"XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.280776569572593
+"temp",15,"XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.312818328053956
+"temp",15,"XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.309698377775533
+"temp",15,"XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.267346552492031
+"temp",15,"XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.297797907144184
+"temp",15,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.285737830223756
+"temp",15,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.276738897222704
+"temp",15,"LightGBM","nrounds=200;lr=0.05;leaves=15;min_leaf=25;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=1",0.271057491777381
+"temp",15,"LightGBM","nrounds=350;lr=0.025;leaves=7;min_leaf=40;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=5",0.27440721135069
+"temp",15,"LightGBM","nrounds=400;lr=0.02;leaves=15;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.288024774499923
+"temp",15,"LightGBM","nrounds=300;lr=0.03;leaves=31;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.286770600074815
+"temp",15,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.267880806311376
+"temp",15,"LightGBM","nrounds=350;lr=0.025;leaves=15;min_leaf=70;feature_fraction=0.7;bagging_fraction=0.7;lambda_l2=5",0.28194213150528
+"temp",15,"LightGBM","nrounds=250;lr=0.04;leaves=7;min_leaf=30;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=3",0.271629082591898
+"temp",15,"LightGBM","nrounds=400;lr=0.02;leaves=31;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.274500892153707
+"temp",15,"LightGBM","nrounds=600;lr=0.01;leaves=7;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.282866848618523
+"temp",15,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=120;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=30",0.281830400693203
+"temp",15,"LightGBM","nrounds=450;lr=0.02;leaves=15;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.287534230977911
+"temp",15,"LightGBM","nrounds=350;lr=0.03;leaves=7;min_leaf=70;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.273503720238767
+"temp",15,"LSTM","12",0.438794167942205
+"temp",15,"LSTM","24",0.379920725262042
+"temp",15,"Trend residual XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.275025841042373
+"temp",15,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.265320568096526
+"temp",15,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.266673166551989
+"temp",15,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.235141988236945
+"temp",15,"Trend residual XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.285731616288352
+"temp",15,"Trend residual XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.2757768265599
+"temp",15,"Trend residual XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.272706466776751
+"temp",15,"Trend residual XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.287037876019752
+"temp",15,"Trend residual XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.24279051081205
+"temp",15,"Trend residual XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.26728580093703
+"temp",15,"Trend residual XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.221989908915055
+"temp",15,"Trend residual XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.247666815949186
+"temp",15,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.245759393183377
+"temp",15,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.206488279906961
+"temp",30,"Random Forest","mtry_fraction=0.6;min_node=5;trees=400;sample_fraction=1",0.520628287592552
+"temp",30,"Random Forest","mtry_fraction=0.35;min_node=5;trees=500;sample_fraction=0.85",0.501075273165175
+"temp",30,"Random Forest","mtry_fraction=0.8;min_node=5;trees=500;sample_fraction=0.85",0.515843275330069
+"temp",30,"Random Forest","mtry_fraction=0.5;min_node=10;trees=500;sample_fraction=0.8",0.5029374957347
+"temp",30,"Random Forest","mtry_fraction=0.7;min_node=15;trees=500;sample_fraction=0.8",0.503507142009392
+"temp",30,"Random Forest","mtry_fraction=0.35;min_node=20;trees=500;sample_fraction=0.7",0.501429987491397
+"temp",30,"Random Forest","mtry_fraction=0.8;min_node=10;trees=500;sample_fraction=0.7",0.497480073937756
+"temp",30,"Random Forest","mtry_fraction=0.5;min_node=3;trees=500;sample_fraction=0.9",0.50867155098935
+"temp",30,"Random Forest","mtry_fraction=0.25;min_node=30;trees=700;sample_fraction=0.7",0.500419421693353
+"temp",30,"Random Forest","mtry_fraction=0.5;min_node=30;trees=700;sample_fraction=0.75",0.504270906799797
+"temp",30,"Random Forest","mtry_fraction=0.7;min_node=40;trees=700;sample_fraction=0.65",0.499296506188355
+"temp",30,"Random Forest","mtry_fraction=0.35;min_node=50;trees=800;sample_fraction=0.7",0.509284782175385
+"temp",30,"XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.498985961080466
+"temp",30,"XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.475177886810775
+"temp",30,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.485041798132084
+"temp",30,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.474739847665983
+"temp",30,"XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.502808495420703
+"temp",30,"XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.480731933455949
+"temp",30,"XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.516830751100782
+"temp",30,"XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.502212859041823
+"temp",30,"XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.481740195853192
+"temp",30,"XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.49404006488658
+"temp",30,"XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.455180280476836
+"temp",30,"XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.460205711853061
+"temp",30,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.505144850936092
+"temp",30,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.460101164187983
+"temp",30,"LightGBM","nrounds=200;lr=0.05;leaves=15;min_leaf=25;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=1",0.508210034266525
+"temp",30,"LightGBM","nrounds=350;lr=0.025;leaves=7;min_leaf=40;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=5",0.506441247804526
+"temp",30,"LightGBM","nrounds=400;lr=0.02;leaves=15;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.519281346415822
+"temp",30,"LightGBM","nrounds=300;lr=0.03;leaves=31;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.515451160108013
+"temp",30,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.517217421956099
+"temp",30,"LightGBM","nrounds=350;lr=0.025;leaves=15;min_leaf=70;feature_fraction=0.7;bagging_fraction=0.7;lambda_l2=5",0.519064173100261
+"temp",30,"LightGBM","nrounds=250;lr=0.04;leaves=7;min_leaf=30;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=3",0.497716653940198
+"temp",30,"LightGBM","nrounds=400;lr=0.02;leaves=31;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.520078349139953
+"temp",30,"LightGBM","nrounds=600;lr=0.01;leaves=7;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.504961840110598
+"temp",30,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=120;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=30",0.489339719916261
+"temp",30,"LightGBM","nrounds=450;lr=0.02;leaves=15;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.509528227191502
+"temp",30,"LightGBM","nrounds=350;lr=0.03;leaves=7;min_leaf=70;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.514743523566152
+"temp",30,"LSTM","12",0.673811960798136
+"temp",30,"LSTM","24",0.747117414727696
+"temp",30,"Trend residual XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.752025817363411
+"temp",30,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.41967385183912
+"temp",30,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.531439537811739
+"temp",30,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.417754309142121
+"temp",30,"Trend residual XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.442824419835241
+"temp",30,"Trend residual XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.52791336722646
+"temp",30,"Trend residual XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.434270140022769
+"temp",30,"Trend residual XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.500138442589526
+"temp",30,"Trend residual XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.421087827484499
+"temp",30,"Trend residual XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.69436995418359
+"temp",30,"Trend residual XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.386650893628542
+"temp",30,"Trend residual XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.428134471835249
+"temp",30,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.544969195797704
+"temp",30,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.381839906145405
+"pressure",5,"Random Forest","mtry_fraction=0.6;min_node=5;trees=400;sample_fraction=1",0.0280803111034226
+"pressure",5,"Random Forest","mtry_fraction=0.35;min_node=5;trees=500;sample_fraction=0.85",0.0262820483731566
+"pressure",5,"Random Forest","mtry_fraction=0.8;min_node=5;trees=500;sample_fraction=0.85",0.0283184585531097
+"pressure",5,"Random Forest","mtry_fraction=0.5;min_node=10;trees=500;sample_fraction=0.8",0.0262227147821985
+"pressure",5,"Random Forest","mtry_fraction=0.7;min_node=15;trees=500;sample_fraction=0.8",0.0269627882709858
+"pressure",5,"Random Forest","mtry_fraction=0.35;min_node=20;trees=500;sample_fraction=0.7",0.0251754006075957
+"pressure",5,"Random Forest","mtry_fraction=0.8;min_node=10;trees=500;sample_fraction=0.7",0.0269985394200937
+"pressure",5,"Random Forest","mtry_fraction=0.5;min_node=3;trees=500;sample_fraction=0.9",0.0268527754120924
+"pressure",5,"Random Forest","mtry_fraction=0.25;min_node=30;trees=700;sample_fraction=0.7",0.0245490214927396
+"pressure",5,"Random Forest","mtry_fraction=0.5;min_node=30;trees=700;sample_fraction=0.75",0.025074132357786
+"pressure",5,"Random Forest","mtry_fraction=0.7;min_node=40;trees=700;sample_fraction=0.65",0.0250799087449319
+"pressure",5,"Random Forest","mtry_fraction=0.35;min_node=50;trees=800;sample_fraction=0.7",0.0239494833847964
+"pressure",5,"XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.0250592895202459
+"pressure",5,"XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0225115171628186
+"pressure",5,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0238997995858683
+"pressure",5,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.0217352037895479
+"pressure",5,"XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.0264485154900927
+"pressure",5,"XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.021994826710136
+"pressure",5,"XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.0215236924313829
+"pressure",5,"XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.0215745222461551
+"pressure",5,"XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.0222140046526761
+"pressure",5,"XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.0211997878017418
+"pressure",5,"XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.0211188040848157
+"pressure",5,"XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.0218577505643986
+"pressure",5,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.0247595779971862
+"pressure",5,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.0213403850365198
+"pressure",5,"LightGBM","nrounds=200;lr=0.05;leaves=15;min_leaf=25;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=1",0.0244375387932814
+"pressure",5,"LightGBM","nrounds=350;lr=0.025;leaves=7;min_leaf=40;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=5",0.0232202940083781
+"pressure",5,"LightGBM","nrounds=400;lr=0.02;leaves=15;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.0227765166043986
+"pressure",5,"LightGBM","nrounds=300;lr=0.03;leaves=31;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.023036482497345
+"pressure",5,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.0223925896552308
+"pressure",5,"LightGBM","nrounds=350;lr=0.025;leaves=15;min_leaf=70;feature_fraction=0.7;bagging_fraction=0.7;lambda_l2=5",0.0227704714247621
+"pressure",5,"LightGBM","nrounds=250;lr=0.04;leaves=7;min_leaf=30;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=3",0.0238353037153525
+"pressure",5,"LightGBM","nrounds=400;lr=0.02;leaves=31;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.0226684411580982
+"pressure",5,"LightGBM","nrounds=600;lr=0.01;leaves=7;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0218817842399447
+"pressure",5,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=120;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=30",0.0217696841366882
+"pressure",5,"LightGBM","nrounds=450;lr=0.02;leaves=15;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.022492501028916
+"pressure",5,"LightGBM","nrounds=350;lr=0.03;leaves=7;min_leaf=70;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0228508504481607
+"pressure",5,"LSTM","12",0.0349281521638729
+"pressure",5,"LSTM","24",0.0547240923082538
+"pressure",5,"Trend residual XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.0249141489149434
+"pressure",5,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0217386251384655
+"pressure",5,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0226463678975214
+"pressure",5,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.0214172026615603
+"pressure",5,"Trend residual XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.0257239577795731
+"pressure",5,"Trend residual XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.0220205188694708
+"pressure",5,"Trend residual XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.0225340667077107
+"pressure",5,"Trend residual XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.0227193615848727
+"pressure",5,"Trend residual XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.0218506091945047
+"pressure",5,"Trend residual XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.022016191467497
+"pressure",5,"Trend residual XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.0218292516271389
+"pressure",5,"Trend residual XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.0215381558406463
+"pressure",5,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.0283965854385555
+"pressure",5,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.0224403460404637
+"pressure",15,"Random Forest","mtry_fraction=0.6;min_node=5;trees=400;sample_fraction=1",0.0254195320759925
+"pressure",15,"Random Forest","mtry_fraction=0.35;min_node=5;trees=500;sample_fraction=0.85",0.0235338387231781
+"pressure",15,"Random Forest","mtry_fraction=0.8;min_node=5;trees=500;sample_fraction=0.85",0.0250536845793921
+"pressure",15,"Random Forest","mtry_fraction=0.5;min_node=10;trees=500;sample_fraction=0.8",0.0238549691089578
+"pressure",15,"Random Forest","mtry_fraction=0.7;min_node=15;trees=500;sample_fraction=0.8",0.0244339354042608
+"pressure",15,"Random Forest","mtry_fraction=0.35;min_node=20;trees=500;sample_fraction=0.7",0.0231690376203713
+"pressure",15,"Random Forest","mtry_fraction=0.8;min_node=10;trees=500;sample_fraction=0.7",0.024292347403794
+"pressure",15,"Random Forest","mtry_fraction=0.5;min_node=3;trees=500;sample_fraction=0.9",0.0241790536655386
+"pressure",15,"Random Forest","mtry_fraction=0.25;min_node=30;trees=700;sample_fraction=0.7",0.0229714147320945
+"pressure",15,"Random Forest","mtry_fraction=0.5;min_node=30;trees=700;sample_fraction=0.75",0.0238712775270078
+"pressure",15,"Random Forest","mtry_fraction=0.7;min_node=40;trees=700;sample_fraction=0.65",0.0243851306985154
+"pressure",15,"Random Forest","mtry_fraction=0.35;min_node=50;trees=800;sample_fraction=0.7",0.0231328574301752
+"pressure",15,"XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.023456258515475
+"pressure",15,"XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0233635589589456
+"pressure",15,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0230437250011889
+"pressure",15,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.0233934287151021
+"pressure",15,"XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.0228109452535123
+"pressure",15,"XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.0234927249948656
+"pressure",15,"XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.0235039978094744
+"pressure",15,"XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.0234999856139489
+"pressure",15,"XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.0236427902391553
+"pressure",15,"XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.0236480236430675
+"pressure",15,"XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.0235508114326121
+"pressure",15,"XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.023686323089767
+"pressure",15,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.025537139039647
+"pressure",15,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.0235490412508864
+"pressure",15,"LightGBM","nrounds=200;lr=0.05;leaves=15;min_leaf=25;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=1",0.0235430610370134
+"pressure",15,"LightGBM","nrounds=350;lr=0.025;leaves=7;min_leaf=40;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=5",0.0239507568846961
+"pressure",15,"LightGBM","nrounds=400;lr=0.02;leaves=15;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.0240234411065647
+"pressure",15,"LightGBM","nrounds=300;lr=0.03;leaves=31;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.0242489910776867
+"pressure",15,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.0242412958003078
+"pressure",15,"LightGBM","nrounds=350;lr=0.025;leaves=15;min_leaf=70;feature_fraction=0.7;bagging_fraction=0.7;lambda_l2=5",0.024456888674434
+"pressure",15,"LightGBM","nrounds=250;lr=0.04;leaves=7;min_leaf=30;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=3",0.0238315389330938
+"pressure",15,"LightGBM","nrounds=400;lr=0.02;leaves=31;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.0241289548249317
+"pressure",15,"LightGBM","nrounds=600;lr=0.01;leaves=7;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0242188601468389
+"pressure",15,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=120;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=30",0.0243402913893384
+"pressure",15,"LightGBM","nrounds=450;lr=0.02;leaves=15;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0245778386707277
+"pressure",15,"LightGBM","nrounds=350;lr=0.03;leaves=7;min_leaf=70;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0244986771004903
+"pressure",15,"LSTM","12",0.0356742377274086
+"pressure",15,"LSTM","24",0.040321209333812
+"pressure",15,"Trend residual XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.0236798876713942
+"pressure",15,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0242805924617643
+"pressure",15,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0237338148575644
+"pressure",15,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.0243434243885952
+"pressure",15,"Trend residual XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.024626996614989
+"pressure",15,"Trend residual XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.0242911529479057
+"pressure",15,"Trend residual XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.025266324138705
+"pressure",15,"Trend residual XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.0259941911033402
+"pressure",15,"Trend residual XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.024299397352785
+"pressure",15,"Trend residual XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.0250472788088348
+"pressure",15,"Trend residual XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.0261919111524998
+"pressure",15,"Trend residual XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.0251103640525519
+"pressure",15,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.0335070689664815
+"pressure",15,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.0274427367742839
+"pressure",30,"Random Forest","mtry_fraction=0.6;min_node=5;trees=400;sample_fraction=1",0.0297129637541649
+"pressure",30,"Random Forest","mtry_fraction=0.35;min_node=5;trees=500;sample_fraction=0.85",0.0295022465080103
+"pressure",30,"Random Forest","mtry_fraction=0.8;min_node=5;trees=500;sample_fraction=0.85",0.0294776742648166
+"pressure",30,"Random Forest","mtry_fraction=0.5;min_node=10;trees=500;sample_fraction=0.8",0.0294953088253181
+"pressure",30,"Random Forest","mtry_fraction=0.7;min_node=15;trees=500;sample_fraction=0.8",0.0295203182872157
+"pressure",30,"Random Forest","mtry_fraction=0.35;min_node=20;trees=500;sample_fraction=0.7",0.0288340158828996
+"pressure",30,"Random Forest","mtry_fraction=0.8;min_node=10;trees=500;sample_fraction=0.7",0.0297938066910239
+"pressure",30,"Random Forest","mtry_fraction=0.5;min_node=3;trees=500;sample_fraction=0.9",0.0294567390073211
+"pressure",30,"Random Forest","mtry_fraction=0.25;min_node=30;trees=700;sample_fraction=0.7",0.0278418835024258
+"pressure",30,"Random Forest","mtry_fraction=0.5;min_node=30;trees=700;sample_fraction=0.75",0.0286678734113653
+"pressure",30,"Random Forest","mtry_fraction=0.7;min_node=40;trees=700;sample_fraction=0.65",0.0287253379958503
+"pressure",30,"Random Forest","mtry_fraction=0.35;min_node=50;trees=800;sample_fraction=0.7",0.0277073365896248
+"pressure",30,"XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.0304622380342109
+"pressure",30,"XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0276625652055458
+"pressure",30,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0285704308191949
+"pressure",30,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.0269989048706937
+"pressure",30,"XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.030666177833471
+"pressure",30,"XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.0274705196979993
+"pressure",30,"XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.0257787613905028
+"pressure",30,"XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.0258659443754401
+"pressure",30,"XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.0279810787302771
+"pressure",30,"XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.0266521324114549
+"pressure",30,"XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.0266601936335406
+"pressure",30,"XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.0274071711430022
+"pressure",30,"XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.0274435853548775
+"pressure",30,"XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.0262402735258019
+"pressure",30,"LightGBM","nrounds=200;lr=0.05;leaves=15;min_leaf=25;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=1",0.0300821484279508
+"pressure",30,"LightGBM","nrounds=350;lr=0.025;leaves=7;min_leaf=40;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=5",0.0286086802336159
+"pressure",30,"LightGBM","nrounds=400;lr=0.02;leaves=15;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.0285355560312412
+"pressure",30,"LightGBM","nrounds=300;lr=0.03;leaves=31;min_leaf=50;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=10",0.0290469995803521
+"pressure",30,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.0282663520850796
+"pressure",30,"LightGBM","nrounds=350;lr=0.025;leaves=15;min_leaf=70;feature_fraction=0.7;bagging_fraction=0.7;lambda_l2=5",0.0288440247490899
+"pressure",30,"LightGBM","nrounds=250;lr=0.04;leaves=7;min_leaf=30;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=3",0.0294958329719905
+"pressure",30,"LightGBM","nrounds=400;lr=0.02;leaves=31;min_leaf=80;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=15",0.0284724583780621
+"pressure",30,"LightGBM","nrounds=600;lr=0.01;leaves=7;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0279320506602873
+"pressure",30,"LightGBM","nrounds=500;lr=0.015;leaves=7;min_leaf=120;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=30",0.0283219920653995
+"pressure",30,"LightGBM","nrounds=450;lr=0.02;leaves=15;min_leaf=100;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.0286197851014045
+"pressure",30,"LightGBM","nrounds=350;lr=0.03;leaves=7;min_leaf=70;feature_fraction=0.85;bagging_fraction=0.85;lambda_l2=20",0.028417376925221
+"pressure",30,"LSTM","12",0.0323380757734556
+"pressure",30,"LSTM","24",0.0831457698069282
+"pressure",30,"Trend residual XGBoost","nrounds=220;eta=0.05;depth=3;min_child_weight=1;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0",0.0315750883650247
+"pressure",30,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=2;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0288396976767778
+"pressure",30,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=5;alpha=0;gamma=0",0.0290768022358457
+"pressure",30,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=10;alpha=0;gamma=0",0.0293236175706511
+"pressure",30,"Trend residual XGBoost","nrounds=300;eta=0.03;depth=4;min_child_weight=5;subsample=0.7;colsample=0.7;lambda=1;alpha=0;gamma=0",0.0313108300772778
+"pressure",30,"Trend residual XGBoost","nrounds=450;eta=0.02;depth=3;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=10;alpha=0.1;gamma=0",0.029786896706153
+"pressure",30,"Trend residual XGBoost","nrounds=250;eta=0.04;depth=2;min_child_weight=2;subsample=0.85;colsample=0.85;lambda=1;alpha=0;gamma=0.1",0.0291077327251652
+"pressure",30,"Trend residual XGBoost","nrounds=400;eta=0.02;depth=4;min_child_weight=8;subsample=0.85;colsample=0.85;lambda=8;alpha=0;gamma=0.1",0.0305857984122209
+"pressure",30,"Trend residual XGBoost","nrounds=200;eta=0.05;depth=2;min_child_weight=10;subsample=0.85;colsample=0.85;lambda=15;alpha=0;gamma=0",0.029501425281859
+"pressure",30,"Trend residual XGBoost","nrounds=350;eta=0.03;depth=3;min_child_weight=3;subsample=0.85;colsample=0.85;lambda=1;alpha=0.5;gamma=0",0.029620012955288
+"pressure",30,"Trend residual XGBoost","nrounds=650;eta=0.01;depth=2;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=1;gamma=0",0.0328982155018846
+"pressure",30,"Trend residual XGBoost","nrounds=500;eta=0.02;depth=2;min_child_weight=20;subsample=0.7;colsample=0.85;lambda=30;alpha=0;gamma=0",0.0320976444056683
+"pressure",30,"Trend residual XGBoost","nrounds=350;eta=0.025;depth=3;min_child_weight=15;subsample=0.85;colsample=0.85;lambda=20;alpha=0;gamma=0.5",0.0384019836216357
+"pressure",30,"Trend residual XGBoost","nrounds=500;eta=0.015;depth=2;min_child_weight=5;subsample=0.85;colsample=0.85;lambda=20;alpha=2;gamma=0",0.0339124142918464
