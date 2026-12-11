@@ -4,7 +4,7 @@ CONFIG <- list(
   input_file='battery_data.xlsx', input_sheet='Sheet 1', prefer_imported=FALSE,
   output_dir=file.path(path.expand('~/Downloads'),'battery_arc_research_v43_corrected'),
   horizons=c(5,15,30), tolerance_min=0.26,
-  # Verify the source workbook time axis is in minutes before interpreting horizons.
+  # Verification of the source workbook time axis is in minutes before interpreting horizons.
   time_unit='minutes',
   train_frac=0.60, validation_frac=0.20,
   cv_folds=4L, seed=20261013L, cores=2L,
